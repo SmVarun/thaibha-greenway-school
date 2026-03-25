@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1.0" />
+  <title>Gallery – Thaiba Greenways School</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700;900&family=DM+Sans:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css" />
+  <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js"></script>
+  <link rel="stylesheet" href="style.css" />
+  <script>tailwind.config = { theme: { extend: { colors: { forest: { 50: '#f0faf0', 100: '#dcf5dc', 200: '#bbeabb', 500: '#2eaa2e', 600: '#1e8a1e', 700: '#166b16', 800: '#0f4f0f', 900: '#0a360a' }, gold: { 400: '#f5c842', 500: '#e8b820' } }, fontFamily: { serif: ['Playfair Display', 'Georgia', 'serif'], sans: ['DM Sans', 'sans-serif'] } } } }</script>
+  <style>
+    .active-filter {
+      background: #166b16 !important;
+      color: white !important;
+      border-color: #166b16 !important;
+    }
+
+    @keyframes fadeIn {
+      from {
+        opacity: 0;
+        transform: scale(0.95);
+      }
+
+      to {
+        opacity: 1;
+        transform: scale(1);
+      }
+    }
+  </style>
+</head>
+
+<body class="font-sans bg-gray-50">
+  <header id="navbar" class="fixed top-0 left-0 right-0 z-50 transition-all duration-500">
+    <div class="nav-top bg-forest-800 text-white text-xs py-1.5 px-6 flex items-center justify-between"><span>+91 91643
+        40830</span><a href="mandatory-disclosure.html" class="hover:text-gold-400">Mandatory Disclosure</a></div>
+    <nav class="nav-main bg-white/95 backdrop-blur-md shadow-sm px-6 lg:px-12 py-3 flex items-center justify-between">
+      <a href="index.html" class="flex items-center gap-3">
+        <div
+          class="w-12 h-12 bg-forest-700 rounded-xl flex items-center justify-center text-white font-serif font-bold text-xl">
+          TG</div>
+        <div>
+          <div class="font-serif font-bold text-forest-800 text-lg">Thaiba Greenways School</div>
+          <div class="text-xs text-gray-500">CBSE Affiliated | Harihara</div>
+        </div>
+      </a>
+      <ul class="hidden lg:flex items-center gap-1 text-sm font-medium text-gray-700">
+        <li><a href="index.html" class="nav-link px-3 py-2 rounded-lg hover:bg-forest-50">Home</a></li>
+        <li><a href="about.html" class="nav-link px-3 py-2 rounded-lg hover:bg-forest-50">About Us</a></li>
+        <li><a href="academics.html" class="nav-link px-3 py-2 rounded-lg hover:bg-forest-50">Academics</a></li>
+        <li><a href="infrastructure.html" class="nav-link px-3 py-2 rounded-lg hover:bg-forest-50">Infrastructure</a>
+        </li>
+        <li><a href="faculty.html" class="nav-link px-3 py-2 rounded-lg hover:bg-forest-50">Faculty</a></li>
+        <li><a href="gallery.html"
+            class="nav-link px-3 py-2 rounded-lg bg-forest-50 text-forest-700 font-semibold">Gallery</a></li>
+        <li><a href="mandatory-disclosure.html" class="nav-link px-3 py-2 rounded-lg hover:bg-forest-50">Disclosure</a>
+        </li>
+        <li><a href="contact.html" class="nav-link px-3 py-2 rounded-lg hover:bg-forest-50">Contact</a></li>
+      </ul>
+      <a href="contact.html"
+        class="hidden lg:inline-flex items-center gap-2 bg-forest-700 text-white px-5 py-2.5 rounded-xl text-sm font-semibold"><i
+          data-lucide="user-plus" class="w-4 h-4"></i>Enquire Now</a>
+      <button id="menuToggle" class="lg:hidden p-2 rounded-lg hover:bg-gray-100"><i data-lucide="menu"
+          class="w-6 h-6"></i></button>
+    </nav>
+    <div id="mobileMenu" class="hidden lg:hidden bg-white border-t shadow-xl">
+      <div class="px-6 py-4 flex flex-col gap-1 text-sm"><a href="index.html"
+          class="py-2 px-3 rounded-lg hover:bg-forest-50">Home</a><a href="about.html"
+          class="py-2 px-3 rounded-lg hover:bg-forest-50">About</a><a href="academics.html"
+          class="py-2 px-3 rounded-lg hover:bg-forest-50">Academics</a><a href="infrastructure.html"
+          class="py-2 px-3 rounded-lg hover:bg-forest-50">Infrastructure</a><a href="faculty.html"
+          class="py-2 px-3 rounded-lg hover:bg-forest-50">Faculty</a><a href="gallery.html"
+          class="py-2 px-3 rounded-lg bg-forest-50 text-forest-700">Gallery</a><a href="mandatory-disclosure.html"
+          class="py-2 px-3 rounded-lg hover:bg-forest-50">Disclosure</a><a href="contact.html"
+          class="mt-1 bg-forest-700 text-white py-2.5 px-4 rounded-xl text-center font-semibold">Enquire Now</a></div>
+    </div>
+  </header>
+
+  <section class="page-hero">
+    <div class="container mx-auto px-6 lg:px-12">
+      <p class="breadcrumb mb-3"><a href="index.html">Home</a> / Gallery</p>
+      <h1>Photo Gallery</h1>
+      <p class="text-white/70 mt-3">Moments that capture the spirit, energy, and pride of Thaiba Greenways School.</p>
+    </div>
+  </section>
+
+  <section class="py-20">
+    <div class="container mx-auto px-6 lg:px-12">
+      <!-- Filters -->
+      <div class="flex flex-wrap justify-center gap-3 mb-12" data-aos="fade-up">
+        <button data-filter="all"
+          class="active-filter px-6 py-2.5 rounded-xl border-2 border-gray-200 text-sm font-semibold transition-all hover:border-forest-500">All
+          Photos</button>
+        <button data-filter="events"
+          class="px-6 py-2.5 rounded-xl border-2 border-gray-200 text-sm font-semibold transition-all hover:border-forest-500 text-gray-700">🎉
+          Events</button>
+        <button data-filter="campus"
+          class="px-6 py-2.5 rounded-xl border-2 border-gray-200 text-sm font-semibold transition-all hover:border-forest-500 text-gray-700">🏫
+          Campus</button>
+        <button data-filter="activities"
+          class="px-6 py-2.5 rounded-xl border-2 border-gray-200 text-sm font-semibold transition-all hover:border-forest-500 text-gray-700">⚽
+          Activities</button>
+        <button data-filter="academics"
+          class="px-6 py-2.5 rounded-xl border-2 border-gray-200 text-sm font-semibold transition-all hover:border-forest-500 text-gray-700">📚
+          Academics</button>
+      </div>
+
+      <!-- Gallery Grid -->
+      <div id="galleryGrid" class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4">
+        <!-- Events -->
+        <div class="gallery-item aspect-square" data-category="events" data-color="#1e8a1e" data-label="Annual Day 2024"
+          data-aos="fade-up">
+          <img class="gallery-img" src="images/Annual_Day.png" alt="Annual Day 2024" />
+          <div class="gallery-overlay">
+            <p class="text-white font-semibold text-sm">Annual Day 2024</p>
+          </div>
+        </div>
+        <div class="gallery-item aspect-[4/3]" data-category="events" data-color="#c9950a" data-label="Sports Day"
+          data-aos="fade-up" data-aos-delay="50">
+          <img class="gallery-img" src="images/Sports_Day.png" alt="Sports Day" />
+          <div class="gallery-overlay">
+            <p class="text-white font-semibold text-sm">Sports Day 2024</p>
+          </div>
+        </div>
+        <div class="gallery-item aspect-square" data-category="events" data-color="#0284c7"
+          data-label="Science Exhibition" data-aos="fade-up" data-aos-delay="100">
+          <img class="gallery-img" src="images/Science_Exhibition.png" alt="Science Exhibition" />
+          <div class="gallery-overlay">
+            <p class="text-white font-semibold text-sm">Science Exhibition</p>
+          </div>
+        </div>
+        <div class="gallery-item aspect-[3/4]" data-category="events" data-color="#db2777" data-label="Cultural Fest"
+          data-aos="fade-up" data-aos-delay="150">
+          <img class="gallery-img" src="images/Cultural_event.png" alt="Cultural Fest" />
+          <div class="gallery-overlay">
+            <p class="text-white font-semibold text-sm">Cultural Fest</p>
+          </div>
+        </div>
+
+        <!-- Campus -->
+        <div class="gallery-item aspect-[4/3]" data-category="campus" data-color="#166b16" data-label="School Building"
+          data-aos="fade-up">
+          <img class="gallery-img" src="images/Main_School_Biulding.png" alt="School Building" />
+          <div class="gallery-overlay">
+            <p class="text-white font-semibold text-sm">School Building</p>
+          </div>
+        </div>
+        <div class="gallery-item aspect-square" data-category="campus" data-color="#b45309" data-label="Library"
+          data-aos="fade-up" data-aos-delay="50">
+          <img class="gallery-img" src="images/Laibrary.png" alt="Library" />
+          <div class="gallery-overlay">
+            <p class="text-white font-semibold text-sm">Library</p>
+          </div>
+        </div>
+        <div class="gallery-item aspect-[3/4]" data-category="campus" data-color="#0d9488" data-label="Computer Lab"
+          data-aos="fade-up" data-aos-delay="100">
+          <img class="gallery-img" src="images/Computer_Lab.png" alt="Computer Lab" />
+          <div class="gallery-overlay">
+            <p class="text-white font-semibold text-sm">Computer Lab</p>
+          </div>
+        </div>
+        <div class="gallery-item aspect-square" data-category="campus" data-color="#7c3aed" data-label="Playground"
+          data-aos="fade-up" data-aos-delay="150">
+          <img class="gallery-img" src="images/School_ground.png" alt="Playground" />
+          <div class="gallery-overlay">
+            <p class="text-white font-semibold text-sm">School Ground</p>
+          </div>
+        </div>
+
+        <!-- Activities -->
+        <div class="gallery-item aspect-square" data-category="activities" data-color="#ea580c" data-label="Cricket"
+          data-aos="fade-up">
+          <img class="gallery-img" src="images/Cricket.png" alt="Cricket" />
+          <div class="gallery-overlay">
+            <p class="text-white font-semibold text-sm">Cricket Team</p>
+          </div>
+        </div>
+        <div class="gallery-item aspect-[4/3]" data-category="activities" data-color="#0f766e" data-label="Art Class"
+          data-aos="fade-up" data-aos-delay="50">
+          <img class="gallery-img" src="images/Art_Craft.png" alt="Art & Craft" />
+          <div class="gallery-overlay">
+            <p class="text-white font-semibold text-sm">Art &amp; Craft</p>
+          </div>
+        </div>
+        <div class="gallery-item aspect-square" data-category="activities" data-color="#1d4ed8" data-label="Music Club"
+          data-aos="fade-up" data-aos-delay="100">
+          <img class="gallery-img" src="images/Music.png" alt="Music Club" />
+          <div class="gallery-overlay">
+            <p class="text-white font-semibold text-sm">Music Club</p>
+          </div>
+        </div>
+        <div class="gallery-item aspect-[3/4]" data-category="activities" data-color="#be185d" data-label="Sports Day"
+          data-aos="fade-up" data-aos-delay="150">
+          <img class="gallery-img" src="images/Sports_Day.png" alt="Sports Day" />
+          <div class="gallery-overlay">
+            <p class="text-white font-semibold text-sm">Sports Day</p>
+          </div>
+        </div>
+
+        <!-- Academics -->
+        <div class="gallery-item aspect-[4/3]" data-category="academics" data-color="#1e8a1e" data-label="Classroom"
+          data-aos="fade-up">
+          <img class="gallery-img" src="images/Classroom.png" alt="Smart Classroom" />
+          <div class="gallery-overlay">
+            <p class="text-white font-semibold text-sm">Smart Classroom</p>
+          </div>
+        </div>
+        <div class="gallery-item aspect-square" data-category="academics" data-color="#d97706" data-label="Toppers"
+          data-aos="fade-up" data-aos-delay="50">
+          <img class="gallery-img" src="images/Toppers.png" alt="Board Toppers" />
+          <div class="gallery-overlay">
+            <p class="text-white font-semibold text-sm">Board Toppers 2024</p>
+          </div>
+        </div>
+        <div class="gallery-item aspect-square" data-category="academics" data-color="#0369a1"
+          data-label="Lab Practicals" data-aos="fade-up" data-aos-delay="100">
+          <img class="gallery-img" src="images/Lab.png" alt="Lab Practicals" />
+          <div class="gallery-overlay">
+            <p class="text-white font-semibold text-sm">Lab Practicals</p>
+          </div>
+        </div>
+        <div class="gallery-item aspect-[3/4]" data-category="academics" data-color="#166b16"
+          data-label="Smart Classroom" data-aos="fade-up" data-aos-delay="150">
+          <img class="gallery-img" src="images/Smart_Classroom.png" alt="Smart Classroom" />
+          <div class="gallery-overlay">
+            <p class="text-white font-semibold text-sm">Digital Learning</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Lightbox -->
+  <div id="lightbox">
+    <div class="relative">
+      <img id="lightboxImg" class="w-auto h-auto max-w-[90vw] max-h-[85vh] rounded-2xl object-contain shadow-2xl" src=""
+        alt="Gallery Image" />
+      <button onclick="document.getElementById('lightbox').classList.remove('active')"
+        class="absolute -top-4 -right-4 w-10 h-10 bg-white text-gray-800 rounded-full flex items-center justify-center shadow-lg hover:bg-gray-100"><i
+          data-lucide="x" class="w-5 h-5"></i></button>
+    </div>
+  </div>
+
+  <footer class="bg-forest-950 text-white">
+    <div
+      class="container mx-auto px-6 lg:px-12 py-10 flex flex-col md:flex-row items-center justify-between gap-4 text-forest-400 text-sm">
+      <p>© 2025 Thaiba Greenways School. All Rights Reserved.</p>
+      <div class="flex gap-6"><a href="index.html" class="hover:text-white">Home</a><a href="mandatory-disclosure.html"
+          class="hover:text-white">Mandatory Disclosure</a><a href="contact.html" class="hover:text-white">Contact</a>
+      </div>
+    </div>
+  </footer>
+  <button id="backToTop"
+    class="fixed bottom-6 right-6 z-50 w-12 h-12 bg-forest-700 hover:bg-forest-800 text-white rounded-2xl shadow-lg flex items-center justify-center transition-all duration-300 opacity-0 translate-y-4"><i
+      data-lucide="chevron-up" class="w-5 h-5"></i></button>
+  <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+  <script src="script.js"></script>
+</body>
+
+</html>

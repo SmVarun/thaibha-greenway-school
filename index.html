@@ -1,0 +1,745 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Thaiba Greenways School – CBSE | Harihara, Karnataka</title>
+  <meta name="description"
+    content="Thaiba Greenways School, Harihara – A premier CBSE-affiliated school nurturing excellence since inception." />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700;900&family=DM+Sans:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet" />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- AOS -->
+  <link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css" />
+
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js"></script>
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="style.css" />
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            forest: { 50: '#f0faf0', 100: '#dcf5dc', 200: '#bbeabb', 300: '#88d888', 400: '#55c655', 500: '#2eaa2e', 600: '#1e8a1e', 700: '#166b16', 800: '#0f4f0f', 900: '#0a360a' },
+            gold: { 400: '#f5c842', 500: '#e8b820', 600: '#c9950a' },
+            cream: '#fafdf7',
+          },
+          fontFamily: {
+            serif: ['Playfair Display', 'Georgia', 'serif'],
+            sans: ['DM Sans', 'sans-serif'],
+          },
+        }
+      }
+    };
+  </script>
+</head>
+
+<body class="font-sans bg-white text-gray-800">
+
+  <!-- ===================== NAVBAR ===================== -->
+  <header id="navbar" class="fixed top-0 left-0 right-0 z-50 transition-all duration-500">
+    <div class="nav-top bg-forest-800 text-white text-xs py-1.5 px-6 flex items-center justify-between">
+      <div class="flex items-center gap-4">
+        <span class="flex items-center gap-1"><i data-lucide="phone" class="w-3 h-3"></i> +91 9164340830</span>
+        <span class="flex items-center gap-1"><i data-lucide="mail" class="w-3 h-3"></i>
+          thaibacbsehrr@gmail.com</span>
+      </div>
+      <div class="flex items-center gap-4">
+        <span
+          class="bg-gold-500 text-forest-900 font-semibold px-3 py-0.5 rounded-full text-xs animate-pulse">Admissions
+          Open 2025–26</span>
+        <a href="mandatory-disclosure.html" class="hover:text-gold-400 transition">Mandatory Disclosure</a>
+      </div>
+    </div>
+    <nav class="nav-main bg-white/95 backdrop-blur-md shadow-sm px-6 lg:px-12 py-3 flex items-center justify-between">
+      <a href="index.html" class="flex items-center gap-3">
+        <div
+          class="logo-icon w-12 h-12 bg-forest-700 rounded-xl flex items-center justify-center text-white font-serif font-bold text-xl shadow-lg">
+          TG</div>
+        <div>
+          <div class="font-serif font-bold text-forest-800 text-lg leading-tight">Thaiba Greenways School</div>
+          <div class="text-xs text-gray-500">CBSE Affiliated | Harihara, Karnataka</div>
+        </div>
+      </a>
+      <ul class="hidden lg:flex items-center gap-1 text-sm font-medium text-gray-700">
+        <li><a href="index.html"
+            class="nav-link px-3 py-2 rounded-lg hover:bg-forest-50 hover:text-forest-700 transition-all">Home</a></li>
+        <li><a href="about.html"
+            class="nav-link px-3 py-2 rounded-lg hover:bg-forest-50 hover:text-forest-700 transition-all">About Us</a>
+        </li>
+        <li><a href="academics.html"
+            class="nav-link px-3 py-2 rounded-lg hover:bg-forest-50 hover:text-forest-700 transition-all">Academics</a>
+        </li>
+        <li><a href="infrastructure.html"
+            class="nav-link px-3 py-2 rounded-lg hover:bg-forest-50 hover:text-forest-700 transition-all">Infrastructure</a>
+        </li>
+        <li><a href="faculty.html"
+            class="nav-link px-3 py-2 rounded-lg hover:bg-forest-50 hover:text-forest-700 transition-all">Faculty</a>
+        </li>
+        <li><a href="gallery.html"
+            class="nav-link px-3 py-2 rounded-lg hover:bg-forest-50 hover:text-forest-700 transition-all">Gallery</a>
+        </li>
+        <li><a href="mandatory-disclosure.html"
+            class="nav-link px-3 py-2 rounded-lg hover:bg-forest-50 hover:text-forest-700 transition-all">Disclosure</a>
+        </li>
+        <li><a href="contact.html"
+            class="nav-link px-3 py-2 rounded-lg hover:bg-forest-50 hover:text-forest-700 transition-all">Contact</a>
+        </li>
+      </ul>
+      <a href="contact.html"
+        class="hidden lg:inline-flex items-center gap-2 bg-forest-700 hover:bg-forest-800 text-white px-5 py-2.5 rounded-xl text-sm font-semibold transition-all shadow hover:shadow-md">
+        <i data-lucide="user-plus" class="w-4 h-4"></i> Enquire Now
+      </a>
+      <button id="menuToggle" class="lg:hidden p-2 rounded-lg hover:bg-gray-100">
+        <i data-lucide="menu" class="w-6 h-6"></i>
+      </button>
+    </nav>
+    <!-- Mobile Menu -->
+    <div id="mobileMenu" class="hidden lg:hidden bg-white border-t shadow-xl">
+      <div class="px-6 py-4 flex flex-col gap-1 text-sm font-medium">
+        <a href="index.html" class="py-2 px-3 rounded-lg hover:bg-forest-50 text-forest-800">Home</a>
+        <a href="about.html" class="py-2 px-3 rounded-lg hover:bg-forest-50 text-gray-700">About Us</a>
+        <a href="academics.html" class="py-2 px-3 rounded-lg hover:bg-forest-50 text-gray-700">Academics</a>
+        <a href="infrastructure.html" class="py-2 px-3 rounded-lg hover:bg-forest-50 text-gray-700">Infrastructure</a>
+        <a href="faculty.html" class="py-2 px-3 rounded-lg hover:bg-forest-50 text-gray-700">Faculty</a>
+        <a href="gallery.html" class="py-2 px-3 rounded-lg hover:bg-forest-50 text-gray-700">Gallery</a>
+        <a href="mandatory-disclosure.html" class="py-2 px-3 rounded-lg hover:bg-forest-50 text-gray-700">Mandatory
+          Disclosure</a>
+        <a href="contact.html" class="py-2 px-3 rounded-lg hover:bg-forest-50 text-gray-700">Contact</a>
+        <a href="contact.html"
+          class="mt-2 bg-forest-700 text-white py-2.5 px-4 rounded-xl text-center font-semibold">Enquire Now</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- ===================== HERO ===================== -->
+  <section class="hero-section relative min-h-screen flex items-center overflow-hidden pt-24">
+    <!-- Real school building background -->
+    <div class="absolute inset-0 z-0">
+      <img src="images/Main_School_Biulding.png" alt="Thaiba Greenways School"
+        class="w-full h-full object-cover object-center" />
+    </div>
+    <!-- Dark green overlay for text readability -->
+    <div class="absolute inset-0 z-0"
+      style="background: linear-gradient(135deg, rgba(10,54,10,0.82) 0%, rgba(15,79,15,0.75) 50%, rgba(10,54,10,0.65) 100%)">
+    </div>
+    <div class="hero-overlay absolute inset-0 z-0"></div>
+    <!-- Floating shapes -->
+    <div class="absolute inset-0 z-0 overflow-hidden">
+      <div class="float-shape shape-1"></div>
+      <div class="float-shape shape-2"></div>
+      <div class="float-shape shape-3"></div>
+    </div>
+    <div class="relative z-10 container mx-auto px-6 lg:px-12 py-20">
+      <div class="max-w-3xl">
+        <div
+          class="inline-flex items-center gap-2 bg-white/15 backdrop-blur-sm border border-white/30 text-white text-sm font-medium px-4 py-2 rounded-full mb-6 hero-badge">
+          <span class="w-2 h-2 bg-gold-400 rounded-full animate-pulse"></span>
+          CBSE Affiliated School · Harihara, Karnataka
+        </div>
+        <h1 class="font-serif text-5xl lg:text-7xl font-bold text-white leading-tight mb-6 hero-title">
+          Where Every Child <span class="text-gold-400">Grows</span> &amp; Thrives
+        </h1>
+        <p class="text-lg lg:text-xl text-white/85 mb-10 max-w-xl leading-relaxed hero-sub">
+          Thaiba Greenways School nurtures young minds with a holistic CBSE education — blending academic excellence
+          with character, creativity, and compassion.
+        </p>
+        <div class="flex flex-wrap gap-4 hero-btns">
+          <a href="contact.html"
+            class="inline-flex items-center gap-2 bg-gold-500 hover:bg-gold-400 text-forest-900 font-bold px-8 py-4 rounded-2xl transition-all shadow-lg hover:shadow-xl hover:-translate-y-0.5 text-base">
+            <i data-lucide="clipboard-list" class="w-5 h-5"></i> Apply for Admission
+          </a>
+          <a href="about.html"
+            class="inline-flex items-center gap-2 bg-white/15 hover:bg-white/25 backdrop-blur-sm border border-white/40 text-white font-semibold px-8 py-4 rounded-2xl transition-all text-base">
+            <i data-lucide="play-circle" class="w-5 h-5"></i> Discover Our School
+          </a>
+        </div>
+      </div>
+    </div>
+    <!-- Hero stats bar -->
+    <div class="absolute bottom-0 left-0 right-0 z-10">
+      <div class="bg-white/10 backdrop-blur-md border-t border-white/20 grid grid-cols-2 lg:grid-cols-4">
+        <div class="px-8 py-5 text-center border-r border-white/20">
+          <div class="font-serif text-3xl font-bold text-white"><span class="counter" data-target="1200">0</span>+</div>
+          <div class="text-white/70 text-sm mt-1">Students Enrolled</div>
+        </div>
+        <div class="px-8 py-5 text-center border-r border-white/20">
+          <div class="font-serif text-3xl font-bold text-white"><span class="counter" data-target="65">0</span>+</div>
+          <div class="text-white/70 text-sm mt-1">Qualified Faculty</div>
+        </div>
+        <div class="px-8 py-5 text-center border-r border-white/20">
+          <div class="font-serif text-3xl font-bold text-white"><span class="counter" data-target="100">0</span>%</div>
+          <div class="text-white/70 text-sm mt-1">Board Pass Rate</div>
+        </div>
+        <div class="px-8 py-5 text-center">
+          <div class="font-serif text-3xl font-bold text-white"><span class="counter" data-target="20">0</span>+</div>
+          <div class="text-white/70 text-sm mt-1">Years of Excellence</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== NOTICE BOARD + QUICK LINKS ===================== -->
+  <section class="bg-forest-50 border-b border-forest-100 py-4">
+    <div class="container mx-auto px-6 lg:px-12 flex flex-col md:flex-row items-center gap-4">
+      <div class="flex items-center gap-3 shrink-0">
+        <div class="bg-forest-700 text-white text-xs font-bold px-3 py-1.5 rounded-lg flex items-center gap-1.5">
+          <i data-lucide="bell" class="w-3.5 h-3.5"></i> NOTICE BOARD
+        </div>
+      </div>
+      <div class="notice-ticker overflow-hidden flex-1 relative h-7">
+        <div class="notice-track absolute whitespace-nowrap text-sm text-forest-800">
+          📢 Admissions Open for 2025–26 — Apply Now &nbsp;&nbsp;•&nbsp;&nbsp; 🎉 Annual Sports Day – March 28, 2025
+          &nbsp;&nbsp;•&nbsp;&nbsp; 📚 Board Exam Revision Classes starting Feb 10 &nbsp;&nbsp;•&nbsp;&nbsp; 🏆 Science
+          Exhibition on Feb 22 — Exciting Projects Await &nbsp;&nbsp;•&nbsp;&nbsp; 📢 Admissions Open for 2025–26 —
+          Apply Now &nbsp;&nbsp;•&nbsp;&nbsp; 🎉 Annual Sports Day – March 28, 2025 &nbsp;&nbsp;•&nbsp;&nbsp;
+        </div>
+      </div>
+      <div class="flex items-center gap-3 shrink-0 text-sm font-medium">
+        <a href="mandatory-disclosure.html"
+          class="flex items-center gap-1.5 text-forest-700 hover:text-forest-900 transition"><i data-lucide="file-text"
+            class="w-4 h-4"></i> Disclosure</a>
+        <a href="contact.html" class="flex items-center gap-1.5 text-forest-700 hover:text-forest-900 transition"><i
+            data-lucide="phone-call" class="w-4 h-4"></i> Admissions</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== ABOUT PREVIEW ===================== -->
+  <section class="py-24 bg-white">
+    <div class="container mx-auto px-6 lg:px-12">
+      <div class="grid lg:grid-cols-2 gap-16 items-center">
+        <div data-aos="fade-right">
+          <div class="relative">
+            <div class="about-img-main rounded-3xl overflow-hidden shadow-2xl aspect-[4/3]">
+              <img src="images/Main_School_Biulding.png" alt="Thaiba Greenways School Building"
+                class="w-full h-full object-cover" />
+            </div>
+            <div class="absolute -bottom-6 -right-6 bg-forest-700 text-white rounded-2xl p-6 shadow-xl w-44 text-center"
+              data-aos="zoom-in" data-aos-delay="200">
+              <div class="font-serif text-4xl font-bold">20+</div>
+              <div class="text-xs mt-1 text-forest-200">Years of Academic Excellence</div>
+            </div>
+            <div class="absolute -top-4 -left-4 bg-gold-500 rounded-2xl p-4 shadow-lg" data-aos="zoom-in"
+              data-aos-delay="300">
+              <i data-lucide="award" class="w-8 h-8 text-forest-900"></i>
+            </div>
+          </div>
+        </div>
+        <div data-aos="fade-left">
+          <div
+            class="inline-flex items-center gap-2 bg-forest-50 border border-forest-200 text-forest-700 text-sm font-semibold px-4 py-2 rounded-full mb-5">
+            <i data-lucide="leaf" class="w-4 h-4"></i> About Thaiba Greenways
+          </div>
+          <h2 class="font-serif text-4xl lg:text-5xl font-bold text-gray-900 mb-6 leading-tight">
+            Growing Minds, <br /><span class="text-forest-700">Shaping Futures</span>
+          </h2>
+          <p class="text-gray-600 leading-relaxed mb-5">
+            Founded with a vision to provide world-class CBSE education in the heartland of Karnataka, Thaiba Greenways
+            School stands as a beacon of academic excellence and holistic development in Harihara.
+          </p>
+          <p class="text-gray-600 leading-relaxed mb-8">
+            Our student-centric approach combines rigorous academics with co-curricular activities, sports, and values
+            education — preparing students not just for examinations, but for life.
+          </p>
+          <div class="grid grid-cols-2 gap-4 mb-8">
+            <div class="flex items-start gap-3">
+              <div class="w-8 h-8 bg-forest-100 rounded-lg flex items-center justify-center shrink-0 mt-0.5"><i
+                  data-lucide="check-circle-2" class="w-4 h-4 text-forest-700"></i></div>
+              <div>
+                <div class="font-semibold text-gray-800 text-sm">CBSE Affiliated</div>
+                <div class="text-xs text-gray-500">Nationally Recognized</div>
+              </div>
+            </div>
+            <div class="flex items-start gap-3">
+              <div class="w-8 h-8 bg-forest-100 rounded-lg flex items-center justify-center shrink-0 mt-0.5"><i
+                  data-lucide="users" class="w-4 h-4 text-forest-700"></i></div>
+              <div>
+                <div class="font-semibold text-gray-800 text-sm">Expert Faculty</div>
+                <div class="text-xs text-gray-500">Dedicated Educators</div>
+              </div>
+            </div>
+            <div class="flex items-start gap-3">
+              <div class="w-8 h-8 bg-forest-100 rounded-lg flex items-center justify-center shrink-0 mt-0.5"><i
+                  data-lucide="flask-conical" class="w-4 h-4 text-forest-700"></i></div>
+              <div>
+                <div class="font-semibold text-gray-800 text-sm">Modern Labs</div>
+                <div class="text-xs text-gray-500">State-of-the-Art</div>
+              </div>
+            </div>
+            <div class="flex items-start gap-3">
+              <div class="w-8 h-8 bg-forest-100 rounded-lg flex items-center justify-center shrink-0 mt-0.5"><i
+                  data-lucide="heart" class="w-4 h-4 text-forest-700"></i></div>
+              <div>
+                <div class="font-semibold text-gray-800 text-sm">Values-Based</div>
+                <div class="text-xs text-gray-500">Holistic Growth</div>
+              </div>
+            </div>
+          </div>
+          <a href="about.html"
+            class="inline-flex items-center gap-2 bg-forest-700 hover:bg-forest-800 text-white font-semibold px-7 py-3.5 rounded-xl transition-all shadow hover:shadow-md">
+            Learn More About Us <i data-lucide="arrow-right" class="w-4 h-4"></i>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== FACILITIES ===================== -->
+  <section class="py-24 bg-gray-50">
+    <div class="container mx-auto px-6 lg:px-12">
+      <div class="text-center mb-16" data-aos="fade-up">
+        <div
+          class="inline-flex items-center gap-2 bg-forest-50 border border-forest-200 text-forest-700 text-sm font-semibold px-4 py-2 rounded-full mb-4">
+          <i data-lucide="building-2" class="w-4 h-4"></i> Our Facilities
+        </div>
+        <h2 class="font-serif text-4xl lg:text-5xl font-bold text-gray-900 mb-4">World-Class Infrastructure</h2>
+        <p class="text-gray-500 max-w-2xl mx-auto">Every resource a student needs to learn, explore, and excel — all
+          within our campus.</p>
+      </div>
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+        <div
+          class="facility-card bg-white rounded-2xl p-7 shadow-sm hover:shadow-xl transition-all duration-300 hover:-translate-y-1 group"
+          data-aos="fade-up" data-aos-delay="0">
+          <div
+            class="w-14 h-14 bg-forest-50 group-hover:bg-forest-700 rounded-2xl flex items-center justify-center mb-5 transition-all duration-300">
+            <i data-lucide="monitor"
+              class="w-7 h-7 text-forest-700 group-hover:text-white transition-colors duration-300"></i>
+          </div>
+          <h3 class="font-serif text-xl font-bold text-gray-900 mb-2">Smart Classrooms</h3>
+          <p class="text-gray-500 text-sm leading-relaxed">Interactive digital boards, multimedia projectors, and
+            tech-enabled learning environments for every grade.</p>
+        </div>
+        <div
+          class="facility-card bg-white rounded-2xl p-7 shadow-sm hover:shadow-xl transition-all duration-300 hover:-translate-y-1 group"
+          data-aos="fade-up" data-aos-delay="80">
+          <div
+            class="w-14 h-14 bg-forest-50 group-hover:bg-forest-700 rounded-2xl flex items-center justify-center mb-5 transition-all duration-300">
+            <i data-lucide="book-open"
+              class="w-7 h-7 text-forest-700 group-hover:text-white transition-colors duration-300"></i>
+          </div>
+          <h3 class="font-serif text-xl font-bold text-gray-900 mb-2">Vast Library</h3>
+          <p class="text-gray-500 text-sm leading-relaxed">Over 8,000 books, periodicals, e-resources, and a serene
+            reading room fostering a love of literature.</p>
+        </div>
+        <div
+          class="facility-card bg-white rounded-2xl p-7 shadow-sm hover:shadow-xl transition-all duration-300 hover:-translate-y-1 group"
+          data-aos="fade-up" data-aos-delay="160">
+          <div
+            class="w-14 h-14 bg-forest-50 group-hover:bg-forest-700 rounded-2xl flex items-center justify-center mb-5 transition-all duration-300">
+            <i data-lucide="flask-conical"
+              class="w-7 h-7 text-forest-700 group-hover:text-white transition-colors duration-300"></i>
+          </div>
+          <h3 class="font-serif text-xl font-bold text-gray-900 mb-2">Science Labs</h3>
+          <p class="text-gray-500 text-sm leading-relaxed">Fully-equipped Physics, Chemistry, and Biology labs with
+            modern apparatus for hands-on learning.</p>
+        </div>
+        <div
+          class="facility-card bg-white rounded-2xl p-7 shadow-sm hover:shadow-xl transition-all duration-300 hover:-translate-y-1 group"
+          data-aos="fade-up" data-aos-delay="240">
+          <div
+            class="w-14 h-14 bg-forest-50 group-hover:bg-forest-700 rounded-2xl flex items-center justify-center mb-5 transition-all duration-300">
+            <i data-lucide="laptop"
+              class="w-7 h-7 text-forest-700 group-hover:text-white transition-colors duration-300"></i>
+          </div>
+          <h3 class="font-serif text-xl font-bold text-gray-900 mb-2">Computer Lab</h3>
+          <p class="text-gray-500 text-sm leading-relaxed">50+ modern computers with high-speed internet, enabling
+            digital literacy and coding skills from an early age.</p>
+        </div>
+        <div
+          class="facility-card bg-white rounded-2xl p-7 shadow-sm hover:shadow-xl transition-all duration-300 hover:-translate-y-1 group"
+          data-aos="fade-up" data-aos-delay="320">
+          <div
+            class="w-14 h-14 bg-forest-50 group-hover:bg-forest-700 rounded-2xl flex items-center justify-center mb-5 transition-all duration-300">
+            <i data-lucide="dumbbell"
+              class="w-7 h-7 text-forest-700 group-hover:text-white transition-colors duration-300"></i>
+          </div>
+          <h3 class="font-serif text-xl font-bold text-gray-900 mb-2">Sports Grounds</h3>
+          <p class="text-gray-500 text-sm leading-relaxed">Sprawling grounds for cricket, football, basketball,
+            badminton, and an indoor sports hall.</p>
+        </div>
+        <div
+          class="facility-card bg-white rounded-2xl p-7 shadow-sm hover:shadow-xl transition-all duration-300 hover:-translate-y-1 group"
+          data-aos="fade-up" data-aos-delay="400">
+          <div
+            class="w-14 h-14 bg-forest-50 group-hover:bg-forest-700 rounded-2xl flex items-center justify-center mb-5 transition-all duration-300">
+            <i data-lucide="bus"
+              class="w-7 h-7 text-forest-700 group-hover:text-white transition-colors duration-300"></i>
+          </div>
+          <h3 class="font-serif text-xl font-bold text-gray-900 mb-2">Safe Transport</h3>
+          <p class="text-gray-500 text-sm leading-relaxed">GPS-tracked fleet of school buses covering all major routes
+            in Harihara with trained drivers and attendants.</p>
+        </div>
+      </div>
+      <div class="text-center mt-10" data-aos="fade-up">
+        <a href="infrastructure.html"
+          class="inline-flex items-center gap-2 border-2 border-forest-700 text-forest-700 hover:bg-forest-700 hover:text-white font-semibold px-7 py-3.5 rounded-xl transition-all">
+          View All Infrastructure <i data-lucide="arrow-right" class="w-4 h-4"></i>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== WHY CHOOSE US ===================== -->
+  <section class="py-24 why-section relative overflow-hidden">
+    <div class="absolute inset-0 bg-gradient-to-br from-forest-800 to-forest-950"></div>
+    <div class="absolute inset-0 why-pattern opacity-5"></div>
+    <div class="relative z-10 container mx-auto px-6 lg:px-12">
+      <div class="grid lg:grid-cols-2 gap-16 items-center">
+        <div data-aos="fade-right">
+          <div
+            class="inline-flex items-center gap-2 bg-white/10 border border-white/20 text-green-300 text-sm font-semibold px-4 py-2 rounded-full mb-6">
+            <i data-lucide="star" class="w-4 h-4"></i> Why Choose Us
+          </div>
+          <h2 class="font-serif text-4xl lg:text-5xl font-bold text-white mb-8 leading-tight">
+            A School That Goes <span class="text-gold-400">Beyond</span> Textbooks
+          </h2>
+          <div class="space-y-5">
+            <div
+              class="flex items-start gap-4 bg-white/5 hover:bg-white/10 rounded-2xl p-5 transition-all duration-300">
+              <div
+                class="w-10 h-10 bg-gold-500/20 border border-gold-400/30 rounded-xl flex items-center justify-center shrink-0">
+                <i data-lucide="graduation-cap" class="w-5 h-5 text-gold-400"></i>
+              </div>
+              <div>
+                <h4 class="text-white font-semibold mb-1">CBSE Excellence</h4>
+                <p class="text-white/60 text-sm">Consistent 100%+ pass rate in board exams with numerous district
+                  toppers
+                  every year.</p>
+              </div>
+            </div>
+            <div
+              class="flex items-start gap-4 bg-white/5 hover:bg-white/10 rounded-2xl p-5 transition-all duration-300">
+              <div
+                class="w-10 h-10 bg-gold-500/20 border border-gold-400/30 rounded-xl flex items-center justify-center shrink-0">
+                <i data-lucide="brain" class="w-5 h-5 text-gold-400"></i>
+              </div>
+              <div>
+                <h4 class="text-white font-semibold mb-1">Holistic Development</h4>
+                <p class="text-white/60 text-sm">Sports, arts, music, dance, debate — our students excel in every arena
+                  of life.</p>
+              </div>
+            </div>
+            <div
+              class="flex items-start gap-4 bg-white/5 hover:bg-white/10 rounded-2xl p-5 transition-all duration-300">
+              <div
+                class="w-10 h-10 bg-gold-500/20 border border-gold-400/30 rounded-xl flex items-center justify-center shrink-0">
+                <i data-lucide="shield-check" class="w-5 h-5 text-gold-400"></i>
+              </div>
+              <div>
+                <h4 class="text-white font-semibold mb-1">Safe &amp; Secure Campus</h4>
+                <p class="text-white/60 text-sm">24/7 CCTV surveillance, trained security staff, and a child-safe
+                  environment for every student.</p>
+              </div>
+            </div>
+            <div
+              class="flex items-start gap-4 bg-white/5 hover:bg-white/10 rounded-2xl p-5 transition-all duration-300">
+              <div
+                class="w-10 h-10 bg-gold-500/20 border border-gold-400/30 rounded-xl flex items-center justify-center shrink-0">
+                <i data-lucide="heart-handshake" class="w-5 h-5 text-gold-400"></i>
+              </div>
+              <div>
+                <h4 class="text-white font-semibold mb-1">Parent Partnership</h4>
+                <p class="text-white/60 text-sm">Regular PTMs, digital progress reports, and an open-door policy for
+                  proactive communication.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div data-aos="fade-left" class="grid grid-cols-2 gap-4">
+          <div
+            class="stat-card bg-white/10 backdrop-blur-sm border border-white/15 rounded-2xl p-7 text-center hover:bg-white/15 transition-all">
+            <div class="font-serif text-5xl font-bold text-gold-400 mb-2"><span class="counter2"
+                data-target="1200">0</span>+</div>
+            <div class="text-white/70 text-sm">Happy Students</div>
+          </div>
+          <div
+            class="stat-card bg-white/10 backdrop-blur-sm border border-white/15 rounded-2xl p-7 text-center hover:bg-white/15 transition-all">
+            <div class="font-serif text-5xl font-bold text-gold-400 mb-2"><span class="counter2"
+                data-target="65">0</span>+</div>
+            <div class="text-white/70 text-sm">Expert Teachers</div>
+          </div>
+          <div
+            class="stat-card bg-white/10 backdrop-blur-sm border border-white/15 rounded-2xl p-7 text-center hover:bg-white/15 transition-all">
+            <div class="font-serif text-5xl font-bold text-gold-400 mb-2"><span class="counter2"
+                data-target="100">0</span>%</div>
+            <div class="text-white/70 text-sm">Board Pass Rate</div>
+          </div>
+          <div
+            class="stat-card bg-white/10 backdrop-blur-sm border border-white/15 rounded-2xl p-7 text-center hover:bg-white/15 transition-all">
+            <div class="font-serif text-5xl font-bold text-gold-400 mb-2"><span class="counter2"
+                data-target="200">0</span>+</div>
+            <div class="text-white/70 text-sm">Awards Won</div>
+          </div>
+          <div class="col-span-2 bg-gold-500 rounded-2xl p-6 text-center">
+            <div class="font-serif text-2xl font-bold text-forest-900 mb-1">Admissions Open</div>
+            <div class="text-forest-800 text-sm mb-4">2025–26 Academic Year · Limited Seats</div>
+            <a href="contact.html"
+              class="inline-flex items-center gap-2 bg-forest-800 text-white font-semibold px-6 py-3 rounded-xl hover:bg-forest-900 transition-all">
+              Apply Now <i data-lucide="arrow-right" class="w-4 h-4"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== TESTIMONIALS ===================== -->
+  <section class="py-24 bg-white">
+    <div class="container mx-auto px-6 lg:px-12">
+      <div class="text-center mb-16" data-aos="fade-up">
+        <div
+          class="inline-flex items-center gap-2 bg-forest-50 border border-forest-200 text-forest-700 text-sm font-semibold px-4 py-2 rounded-full mb-4">
+          <i data-lucide="quote" class="w-4 h-4"></i> Parent Testimonials
+        </div>
+        <h2 class="font-serif text-4xl lg:text-5xl font-bold text-gray-900 mb-4">What Families Say</h2>
+      </div>
+      <div class="grid md:grid-cols-3 gap-6">
+        <div class="testimonial-card bg-gray-50 rounded-2xl p-8 relative" data-aos="fade-up" data-aos-delay="0">
+          <div class="text-gold-400 flex gap-0.5 mb-4">★★★★★</div>
+          <p class="text-gray-600 leading-relaxed mb-6 italic">"Thaiba Greenways has been exceptional for my daughter.
+            The teachers are attentive, the campus is beautiful, and the overall atmosphere is perfect for learning. My
+            child looks forward to school every day!"</p>
+          <div class="flex items-center gap-3">
+            <div
+              class="w-10 h-10 bg-forest-200 rounded-full flex items-center justify-center font-bold text-forest-700">AF
+            </div>
+            <div>
+              <div class="font-semibold text-gray-800 text-sm"> Ashrafulla</div>
+              <div class="text-xs text-gray-500">Parent of Class 8 student</div>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card bg-forest-800 rounded-2xl p-8 relative" data-aos="fade-up" data-aos-delay="100">
+          <div class="text-gold-400 flex gap-0.5 mb-4">★★★★★</div>
+          <p class="text-white/80 leading-relaxed mb-6 italic">"The school's emphasis on values and character building
+            alongside academics sets it apart. My son has grown tremendously in confidence and discipline since joining
+            Thaiba Greenways."</p>
+          <div class="flex items-center gap-3">
+            <div class="w-10 h-10 bg-white/20 rounded-full flex items-center justify-center font-bold text-white">SB
+            </div>
+            <div>
+              <div class="font-semibold text-white text-sm">Shabana Banu</div>
+              <div class="text-xs text-white/50">Parent of Class 10 student</div>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card bg-gray-50 rounded-2xl p-8 relative" data-aos="fade-up" data-aos-delay="200">
+          <div class="text-gold-400 flex gap-0.5 mb-4">★★★★★</div>
+          <p class="text-gray-600 leading-relaxed mb-6 italic">"Outstanding sports facilities and a very supportive
+            coaching staff. My children have won multiple district-level competitions thanks to the training they
+            receive here. Highly recommended!"</p>
+          <div class="flex items-center gap-3">
+            <div
+              class="w-10 h-10 bg-forest-200 rounded-full flex items-center justify-center font-bold text-forest-700">MN
+            </div>
+            <div>
+              <div class="font-semibold text-gray-800 text-sm">Murty naik</div>
+              <div class="text-xs text-gray-500">Parent of Class 6 &amp; 9 students</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== LATEST NEWS ===================== -->
+  <section class="py-24 bg-gray-50">
+    <div class="container mx-auto px-6 lg:px-12">
+      <div class="flex items-end justify-between mb-14" data-aos="fade-up">
+        <div>
+          <div
+            class="inline-flex items-center gap-2 bg-forest-50 border border-forest-200 text-forest-700 text-sm font-semibold px-4 py-2 rounded-full mb-4">
+            <i data-lucide="newspaper" class="w-4 h-4"></i> News &amp; Events
+          </div>
+          <h2 class="font-serif text-4xl font-bold text-gray-900">Latest Announcements</h2>
+        </div>
+        <a href="#"
+          class="hidden md:inline-flex items-center gap-1 text-forest-700 font-semibold hover:text-forest-900 text-sm">View
+          All <i data-lucide="arrow-right" class="w-4 h-4"></i></a>
+      </div>
+      <div class="grid md:grid-cols-3 gap-6">
+        <div
+          class="news-card bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-lg transition-all duration-300 hover:-translate-y-1"
+          data-aos="fade-up" data-aos-delay="0">
+          <div class="h-44 overflow-hidden">
+            <img src="images/Sports_Day.png" alt="Annual Sports Day"
+              class="w-full h-full object-cover hover:scale-105 transition-transform duration-500" />
+          </div>
+          <div class="p-6">
+            <div class="flex items-center gap-2 text-xs text-gray-400 mb-3"><i data-lucide="calendar"
+                class="w-3.5 h-3.5"></i> January 28, 2025</div>
+            <h4 class="font-serif font-bold text-gray-900 mb-2">Annual Sports Day – March 28</h4>
+            <p class="text-sm text-gray-500 leading-relaxed">Join us for a day of athleticism and sportsmanship as our
+              students compete across 20 events. Parents warmly invited.</p>
+            <a href="#"
+              class="inline-flex items-center gap-1 text-forest-700 font-semibold text-sm mt-4 hover:gap-2 transition-all">Read
+              more <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i></a>
+          </div>
+        </div>
+        <div
+          class="news-card bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-lg transition-all duration-300 hover:-translate-y-1"
+          data-aos="fade-up" data-aos-delay="100">
+          <div class="h-44 overflow-hidden">
+            <img src="images/Science_Exhibition.png" alt="Science Exhibition"
+              class="w-full h-full object-cover hover:scale-105 transition-transform duration-500" />
+          </div>
+          <div class="p-6">
+            <div class="flex items-center gap-2 text-xs text-gray-400 mb-3"><i data-lucide="calendar"
+                class="w-3.5 h-3.5"></i> February 10, 2025</div>
+            <h4 class="font-serif font-bold text-gray-900 mb-2">Science Exhibition – Feb 22</h4>
+            <p class="text-sm text-gray-500 leading-relaxed">Students will showcase innovative projects at our annual
+              Science &amp; Technology Exhibition. Entry open to all.</p>
+            <a href="#"
+              class="inline-flex items-center gap-1 text-forest-700 font-semibold text-sm mt-4 hover:gap-2 transition-all">Read
+              more <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i></a>
+          </div>
+        </div>
+        <div
+          class="news-card bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-lg transition-all duration-300 hover:-translate-y-1"
+          data-aos="fade-up" data-aos-delay="200">
+          <div class="h-44 overflow-hidden">
+            <img src="images/Classroom.png" alt="Board Exam Prep"
+              class="w-full h-full object-cover hover:scale-105 transition-transform duration-500" />
+          </div>
+          <div class="p-6">
+            <div class="flex items-center gap-2 text-xs text-gray-400 mb-3"><i data-lucide="calendar"
+                class="w-3.5 h-3.5"></i> February 5, 2025</div>
+            <h4 class="font-serif font-bold text-gray-900 mb-2">Board Exam Prep – Begins Feb 10</h4>
+            <p class="text-sm text-gray-500 leading-relaxed">Intensive revision classes for Class 10 &amp; 12 students
+              commencing February 10. Timetable released on parent portal.</p>
+            <a href="#"
+              class="inline-flex items-center gap-1 text-forest-700 font-semibold text-sm mt-4 hover:gap-2 transition-all">Read
+              more <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="bg-forest-950 text-white">
+    <div class="container mx-auto px-6 lg:px-12 pt-16 pb-8">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10 mb-12">
+        <div>
+          <div class="flex items-center gap-3 mb-5">
+            <div
+              class="w-10 h-10 bg-forest-700 rounded-xl flex items-center justify-center font-serif font-bold text-lg">
+              TG</div>
+            <div>
+              <div class="font-serif font-bold text-lg leading-tight">Thaiba Greenways School</div>
+              <div class="text-xs text-forest-400">CBSE Affiliated</div>
+            </div>
+          </div>
+          <p class="text-forest-300 text-sm leading-relaxed mb-5">Nurturing excellence, character, and compassion in
+            every student since our founding in Harihara, Karnataka.</p>
+          <div class="flex gap-3">
+            <a href="#"
+              class="w-9 h-9 bg-white/10 hover:bg-forest-700 rounded-lg flex items-center justify-center transition-all"><i
+                data-lucide="facebook" class="w-4 h-4"></i></a>
+            <a href="#"
+              class="w-9 h-9 bg-white/10 hover:bg-forest-700 rounded-lg flex items-center justify-center transition-all"><i
+                data-lucide="instagram" class="w-4 h-4"></i></a>
+            <a href="#"
+              class="w-9 h-9 bg-white/10 hover:bg-forest-700 rounded-lg flex items-center justify-center transition-all"><i
+                data-lucide="youtube" class="w-4 h-4"></i></a>
+            <a href="#"
+              class="w-9 h-9 bg-white/10 hover:bg-forest-700 rounded-lg flex items-center justify-center transition-all"><i
+                data-lucide="twitter" class="w-4 h-4"></i></a>
+          </div>
+        </div>
+        <div>
+          <h4 class="font-semibold text-white mb-5 text-sm uppercase tracking-wider">Quick Links</h4>
+          <ul class="space-y-2.5 text-forest-300 text-sm">
+            <li><a href="about.html" class="hover:text-white hover:pl-1 transition-all flex items-center gap-1.5"><i
+                  data-lucide="chevron-right" class="w-3.5 h-3.5"></i>About Us</a></li>
+            <li><a href="academics.html" class="hover:text-white hover:pl-1 transition-all flex items-center gap-1.5"><i
+                  data-lucide="chevron-right" class="w-3.5 h-3.5"></i>Academics</a></li>
+            <li><a href="faculty.html" class="hover:text-white hover:pl-1 transition-all flex items-center gap-1.5"><i
+                  data-lucide="chevron-right" class="w-3.5 h-3.5"></i>Faculty</a></li>
+            <li><a href="infrastructure.html"
+                class="hover:text-white hover:pl-1 transition-all flex items-center gap-1.5"><i
+                  data-lucide="chevron-right" class="w-3.5 h-3.5"></i>Infrastructure</a></li>
+            <li><a href="gallery.html" class="hover:text-white hover:pl-1 transition-all flex items-center gap-1.5"><i
+                  data-lucide="chevron-right" class="w-3.5 h-3.5"></i>Gallery</a></li>
+            <li><a href="mandatory-disclosure.html"
+                class="hover:text-white hover:pl-1 transition-all flex items-center gap-1.5"><i
+                  data-lucide="chevron-right" class="w-3.5 h-3.5"></i>Mandatory Disclosure</a></li>
+            <li><a href="contact.html" class="hover:text-white hover:pl-1 transition-all flex items-center gap-1.5"><i
+                  data-lucide="chevron-right" class="w-3.5 h-3.5"></i>Contact Us</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="font-semibold text-white mb-5 text-sm uppercase tracking-wider">Academics</h4>
+          <ul class="space-y-2.5 text-forest-300 text-sm">
+            <li><a href="academics.html" class="hover:text-white transition flex items-center gap-1.5"><i
+                  data-lucide="chevron-right" class="w-3.5 h-3.5"></i>Pre-Primary (LKG–UKG)</a></li>
+            <li><a href="academics.html" class="hover:text-white transition flex items-center gap-1.5"><i
+                  data-lucide="chevron-right" class="w-3.5 h-3.5"></i>Primary (Class I–V)</a></li>
+            <li><a href="academics.html" class="hover:text-white transition flex items-center gap-1.5"><i
+                  data-lucide="chevron-right" class="w-3.5 h-3.5"></i>Middle School (VI–VIII)</a></li>
+            <li><a href="academics.html" class="hover:text-white transition flex items-center gap-1.5"><i
+                  data-lucide="chevron-right" class="w-3.5 h-3.5"></i>Secondary (IX–X)</a></li>
+            <li><a href="academics.html" class="hover:text-white transition flex items-center gap-1.5"><i
+                  data-lucide="chevron-right" class="w-3.5 h-3.5"></i>Senior Secondary (XI–XII)</a></li>
+            <li><a href="contact.html" class="hover:text-white transition flex items-center gap-1.5"><i
+                  data-lucide="chevron-right" class="w-3.5 h-3.5"></i>Admission Enquiry</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="font-semibold text-white mb-5 text-sm uppercase tracking-wider">Contact Us</h4>
+          <div class="space-y-4 text-forest-300 text-sm">
+            <div class="flex items-start gap-3">
+              <i data-lucide="map-pin" class="w-4 h-4 text-forest-400 mt-0.5 shrink-0"></i>
+              <span>Thaiba Greenways School, Indira Nagar, Harihar, Davanagere District, Karnataka – 577601</span>
+            </div>
+            <div class="flex items-center gap-3">
+              <i data-lucide="phone" class="w-4 h-4 text-forest-400 shrink-0"></i>
+              <a href="tel:+919164340830" class="hover:text-white transition">+91 9164340830</a>
+            </div>
+            <div class="flex items-center gap-3">
+              <i data-lucide="mail" class="w-4 h-4 text-forest-400 shrink-0"></i>
+              <a href="mailto:thaibacbsehrr@gmail.com" class="hover:text-white transition">thaibacbsehrr@gmail.com</a>
+            </div>
+            <div class="flex items-center gap-3">
+              <i data-lucide="clock" class="w-4 h-4 text-forest-400 shrink-0"></i>
+              <span>Mon–Sat: 8:00 AM – 4:30 PM</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div
+        class="border-t border-forest-800 pt-8 flex flex-col md:flex-row items-center justify-between gap-4 text-forest-400 text-xs">
+        <p>© 2025 Thaiba Greenways School, Harihara. All Rights Reserved.</p>
+        <div class="flex items-center gap-4">
+          <span class="bg-forest-800 px-3 py-1.5 rounded-lg">CBSE Affiliation No: 830481</span>
+          <a href="mandatory-disclosure.html" class="hover:text-white transition">Mandatory Disclosure</a>
+          <a href="#" class="hover:text-white transition">Privacy Policy</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to Top -->
+  <button id="backToTop"
+    class="fixed bottom-6 right-6 z-50 w-12 h-12 bg-forest-700 hover:bg-forest-800 text-white rounded-2xl shadow-lg flex items-center justify-center transition-all duration-300 opacity-0 translate-y-4">
+    <i data-lucide="chevron-up" class="w-5 h-5"></i>
+  </button>
+
+  <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+  <script src="script.js"></script>
+</body>
+
+</html>

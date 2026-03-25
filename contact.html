@@ -1,0 +1,843 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact Us – Thaibha Greenway School</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700;900&family=DM+Sans:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css" />
+  <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js"></script>
+  <link rel="stylesheet" href="style.css" />
+  <script>tailwind.config = { theme: { extend: { colors: { forest: { 50: '#f0faf0', 100: '#dcf5dc', 200: '#bbeabb', 300: '#88d888', 400: '#55c655', 500: '#2eaa2e', 600: '#1e8a1e', 700: '#166b16', 800: '#0f4f0f', 900: '#0a360a', 950: '#061f06' }, gold: { 400: '#f5c842', 500: '#e8b820', 600: '#c9950a' } }, fontFamily: { serif: ['Playfair Display', 'Georgia', 'serif'], sans: ['DM Sans', 'sans-serif'] } } } }</script>
+  <style>
+    .form-input {
+      width: 100%;
+      padding: 0.875rem 1.125rem;
+      border: 1.5px solid #e2e8f0;
+      border-radius: 0.875rem;
+      font-family: 'DM Sans', sans-serif;
+      font-size: 0.9375rem;
+      color: #1a202c;
+      background: #fff;
+      transition: border-color 0.2s, box-shadow 0.2s;
+      outline: none;
+    }
+
+    .form-input:focus {
+      border-color: #166b16;
+      box-shadow: 0 0 0 3px rgba(22, 107, 22, 0.1);
+    }
+
+    .form-input::placeholder {
+      color: #a0aec0;
+    }
+
+    .form-label {
+      display: block;
+      font-size: 0.875rem;
+      font-weight: 600;
+      color: #374151;
+      margin-bottom: 0.375rem;
+    }
+
+    .form-group {
+      margin-bottom: 1.25rem;
+    }
+
+    .info-card {
+      background: #fff;
+      border: 1.5px solid #e2e8f0;
+      border-radius: 1.25rem;
+      padding: 1.75rem;
+      display: flex;
+      align-items: flex-start;
+      gap: 1rem;
+      transition: box-shadow 0.2s, border-color 0.2s;
+    }
+
+    .info-card:hover {
+      box-shadow: 0 8px 30px rgba(22, 107, 22, 0.08);
+      border-color: #bbeabb;
+    }
+
+    .info-icon {
+      width: 3rem;
+      height: 3rem;
+      background: #f0faf0;
+      border-radius: 0.875rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .map-wrapper {
+      border-radius: 1.5rem;
+      overflow: hidden;
+      box-shadow: 0 20px 60px rgba(0, 0, 0, 0.12);
+    }
+
+    .faq-item {
+      border: 1.5px solid #e2e8f0;
+      border-radius: 1rem;
+      overflow: hidden;
+      margin-bottom: 0.75rem;
+    }
+
+    .faq-btn {
+      width: 100%;
+      padding: 1.125rem 1.25rem;
+      text-align: left;
+      font-weight: 600;
+      font-size: 0.9375rem;
+      color: #1a202c;
+      background: #fff;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      cursor: pointer;
+      transition: background 0.2s;
+    }
+
+    .faq-btn:hover {
+      background: #f0faf0;
+    }
+
+    .faq-btn.active {
+      background: #f0faf0;
+      color: #166b16;
+    }
+
+    .faq-body {
+      display: none;
+      padding: 0 1.25rem 1.125rem;
+      color: #4a5568;
+      font-size: 0.9rem;
+      line-height: 1.7;
+      background: #f0faf0;
+    }
+
+    .faq-body.open {
+      display: block;
+    }
+
+    .faq-icon {
+      transition: transform 0.3s;
+    }
+
+    .faq-btn.active .faq-icon {
+      transform: rotate(45deg);
+    }
+
+    .admission-card {
+      background: linear-gradient(135deg, #0f4f0f 0%, #166b16 50%, #1e8a1e 100%);
+      border-radius: 1.5rem;
+      padding: 2.5rem;
+      color: white;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .admission-card::before {
+      content: '';
+      position: absolute;
+      top: -60px;
+      right: -60px;
+      width: 200px;
+      height: 200px;
+      background: rgba(255, 255, 255, 0.04);
+      border-radius: 50%;
+    }
+
+    .admission-card::after {
+      content: '';
+      position: absolute;
+      bottom: -40px;
+      left: 40px;
+      width: 140px;
+      height: 140px;
+      background: rgba(245, 200, 66, 0.06);
+      border-radius: 50%;
+    }
+
+    #successMsg {
+      display: none;
+      background: #f0faf0;
+      border: 1.5px solid #bbeabb;
+      border-radius: 1rem;
+      padding: 1.25rem 1.5rem;
+      color: #166b16;
+      font-weight: 600;
+      text-align: center;
+      margin-top: 1rem;
+    }
+
+    #successMsg.show {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+    }
+
+    .spinner {
+      display: none;
+      width: 1.1rem;
+      height: 1.1rem;
+      border: 2px solid rgba(255, 255, 255, 0.4);
+      border-top-color: #fff;
+      border-radius: 50%;
+      animation: spin 0.7s linear infinite;
+    }
+
+    @keyframes spin {
+      to {
+        transform: rotate(360deg);
+      }
+    }
+
+    .btn-submitting .spinner {
+      display: inline-block;
+    }
+
+    .btn-submitting .btn-text {
+      display: none;
+    }
+
+    .working-hours-table tr:nth-child(even) td {
+      background: #f0faf0;
+    }
+
+    .working-hours-table tr td {
+      padding: 0.6rem 1rem;
+      font-size: 0.875rem;
+    }
+
+    .working-hours-table tr:first-child td {
+      font-weight: 700;
+      color: #166b16;
+    }
+  </style>
+</head>
+
+<body class="font-sans bg-white text-gray-800">
+
+  <!-- NAVBAR -->
+  <header id="navbar" class="fixed top-0 left-0 right-0 z-50 transition-all duration-500">
+    <div class="nav-top bg-forest-800 text-white text-xs py-1.5 px-6 flex items-center justify-between">
+      <div class="flex items-center gap-4">
+        <span class="flex items-center gap-1"><i data-lucide="phone" class="w-3 h-3"></i> +91 9164340830</span>
+        <span class="flex items-center gap-1"><i data-lucide="mail" class="w-3 h-3"></i> thaibacbsehrr@gmail.com</span>
+      </div>
+      <div class="flex items-center gap-4">
+        <span
+          class="bg-gold-500 text-forest-900 font-semibold px-3 py-0.5 rounded-full text-xs animate-pulse">Admissions
+          Open 2025–26</span>
+        <a href="mandatory-disclosure.html" class="hover:text-gold-400 transition">Mandatory Disclosure</a>
+      </div>
+    </div>
+    <nav class="nav-main bg-white/95 backdrop-blur-md shadow-sm px-6 lg:px-12 py-3 flex items-center justify-between">
+      <a href="index.html" class="flex items-center gap-3">
+        <div
+          class="logo-icon w-12 h-12 bg-forest-700 rounded-xl flex items-center justify-center text-white font-serif font-bold text-xl shadow-lg">
+          TG</div>
+        <div>
+          <div class="font-serif font-bold text-forest-800 text-lg leading-tight">Thaibha Greenway School</div>
+          <div class="text-xs text-gray-500">CBSE Affiliated | Harihara, Karnataka</div>
+        </div>
+      </a>
+      <ul class="hidden lg:flex items-center gap-1 text-sm font-medium text-gray-700">
+        <li><a href="index.html"
+            class="nav-link px-3 py-2 rounded-lg hover:bg-forest-50 hover:text-forest-700 transition-all">Home</a></li>
+        <li><a href="about.html"
+            class="nav-link px-3 py-2 rounded-lg hover:bg-forest-50 hover:text-forest-700 transition-all">About Us</a>
+        </li>
+        <li><a href="academics.html"
+            class="nav-link px-3 py-2 rounded-lg hover:bg-forest-50 hover:text-forest-700 transition-all">Academics</a>
+        </li>
+        <li><a href="infrastructure.html"
+            class="nav-link px-3 py-2 rounded-lg hover:bg-forest-50 hover:text-forest-700 transition-all">Infrastructure</a>
+        </li>
+        <li><a href="faculty.html"
+            class="nav-link px-3 py-2 rounded-lg hover:bg-forest-50 hover:text-forest-700 transition-all">Faculty</a>
+        </li>
+        <li><a href="gallery.html"
+            class="nav-link px-3 py-2 rounded-lg hover:bg-forest-50 hover:text-forest-700 transition-all">Gallery</a>
+        </li>
+        <li><a href="mandatory-disclosure.html"
+            class="nav-link px-3 py-2 rounded-lg hover:bg-forest-50 hover:text-forest-700 transition-all">Disclosure</a>
+        </li>
+        <li><a href="contact.html"
+            class="nav-link px-3 py-2 rounded-lg bg-forest-50 text-forest-700 font-semibold transition-all">Contact</a>
+        </li>
+      </ul>
+      <a href="#enquiry"
+        class="hidden lg:inline-flex items-center gap-2 bg-forest-700 hover:bg-forest-800 text-white px-5 py-2.5 rounded-xl text-sm font-semibold transition-all shadow">
+        <i data-lucide="user-plus" class="w-4 h-4"></i> Enquire Now
+      </a>
+      <button id="menuToggle" class="lg:hidden p-2 rounded-lg hover:bg-gray-100"><i data-lucide="menu"
+          class="w-6 h-6"></i></button>
+    </nav>
+    <div id="mobileMenu" class="hidden lg:hidden bg-white border-t shadow-xl">
+      <div class="px-6 py-4 flex flex-col gap-1 text-sm font-medium">
+        <a href="index.html" class="py-2 px-3 rounded-lg hover:bg-forest-50 text-gray-700">Home</a>
+        <a href="about.html" class="py-2 px-3 rounded-lg hover:bg-forest-50 text-gray-700">About Us</a>
+        <a href="academics.html" class="py-2 px-3 rounded-lg hover:bg-forest-50 text-gray-700">Academics</a>
+        <a href="infrastructure.html" class="py-2 px-3 rounded-lg hover:bg-forest-50 text-gray-700">Infrastructure</a>
+        <a href="faculty.html" class="py-2 px-3 rounded-lg hover:bg-forest-50 text-gray-700">Faculty</a>
+        <a href="gallery.html" class="py-2 px-3 rounded-lg hover:bg-forest-50 text-gray-700">Gallery</a>
+        <a href="mandatory-disclosure.html" class="py-2 px-3 rounded-lg hover:bg-forest-50 text-gray-700">Mandatory
+          Disclosure</a>
+        <a href="contact.html" class="py-2 px-3 rounded-lg bg-forest-50 text-forest-700 font-semibold">Contact</a>
+        <a href="#enquiry"
+          class="mt-2 bg-forest-700 text-white py-2.5 px-4 rounded-xl text-center font-semibold">Enquire Now</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- PAGE HERO -->
+  <section class="page-hero">
+    <div class="container mx-auto px-6 lg:px-12">
+      <p class="breadcrumb mb-3"><a href="index.html">Home</a> / Contact Us</p>
+      <h1>Contact Us</h1>
+      <p class="text-white/70 mt-3 max-w-xl">Reach out to us for admissions, enquiries, or any information about Thaibha
+        Greenway School. We're always here to help.</p>
+    </div>
+  </section>
+
+  <!-- CONTACT INFO CARDS -->
+  <section class="py-20 bg-white">
+    <div class="container mx-auto px-6 lg:px-12">
+      <div class="text-center mb-14" data-aos="fade-up">
+        <div
+          class="inline-flex items-center gap-2 bg-forest-50 border border-forest-200 text-forest-700 text-sm font-semibold px-4 py-2 rounded-full mb-4">
+          <i data-lucide="map-pin" class="w-4 h-4"></i> Get In Touch
+        </div>
+        <h2 class="font-serif text-4xl font-bold text-gray-900">We'd Love to Hear From You</h2>
+        <p class="text-gray-500 mt-3 max-w-2xl mx-auto">Whether you're looking to enrol your child, want to visit our
+          campus, or simply have questions about our programmes — our team is ready to assist you.</p>
+      </div>
+
+      <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-5 mb-20">
+        <!-- Address -->
+        <div class="info-card" data-aos="fade-up" data-aos-delay="0">
+          <div class="info-icon"><i data-lucide="map-pin" class="w-5 h-5 text-forest-700"></i></div>
+          <div>
+            <div class="font-semibold text-gray-900 mb-1">Our Address</div>
+            <div class="text-sm text-gray-500 leading-relaxed">Indira Nagar, Harihar<br />Davanagere
+              District<br />Karnataka – 577601</div>
+          </div>
+        </div>
+        <!-- Phone -->
+        <div class="info-card" data-aos="fade-up" data-aos-delay="80">
+          <div class="info-icon"><i data-lucide="phone" class="w-5 h-5 text-forest-700"></i></div>
+          <div>
+            <div class="font-semibold text-gray-900 mb-1">Phone Numbers</div>
+            <div class="text-sm text-gray-500 leading-relaxed">
+              <a href="tel:+919164340830" class="hover:text-forest-700 transition">+91 9164340830</a><br />
+              <span class="text-xs text-gray-400">Mon–Sat, 8 AM – 4 PM</span>
+            </div>
+          </div>
+        </div>
+        <!-- Email -->
+        <div class="info-card" data-aos="fade-up" data-aos-delay="160">
+          <div class="info-icon"><i data-lucide="mail" class="w-5 h-5 text-forest-700"></i></div>
+          <div>
+            <div class="font-semibold text-gray-900 mb-1">Email Us</div>
+            <div class="text-sm text-gray-500 leading-relaxed">
+              <a href="mailto:thaibacbsehrr@gmail.com"
+                class="hover:text-forest-700 transition block">thaibacbsehrr@gmail.com</a>
+            </div>
+          </div>
+        </div>
+        <!-- Hours -->
+        <div class="info-card" data-aos="fade-up" data-aos-delay="240">
+          <div class="info-icon"><i data-lucide="clock" class="w-5 h-5 text-forest-700"></i></div>
+          <div>
+            <div class="font-semibold text-gray-900 mb-1">School Hours</div>
+            <div class="text-sm text-gray-500 leading-relaxed">
+              <span class="block">Mon – Fri: 8:00 AM – 4:00 PM</span>
+              <span class="block">Saturday: 8:00 AM – 1:00 PM</span>
+              <span class="block text-xs text-gray-400 mt-1">Office: 9 AM – 5 PM</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- MAP + FORM ROW -->
+      <div class="grid lg:grid-cols-2 gap-10 items-start">
+
+        <!-- GOOGLE MAP EMBED -->
+        <div data-aos="fade-right">
+          <div class="mb-6">
+            <h3 class="font-serif text-2xl font-bold text-gray-900 mb-1">Find Us on the Map</h3>
+            <p class="text-gray-500 text-sm">Thaibha Greenway School is located in Harihara, Davanagere District,
+              Karnataka.</p>
+          </div>
+          <div class="map-wrapper h-80 bg-forest-50">
+            <!-- Google Maps embed for Harihara, Karnataka -->
+            <iframe
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3873.4!2d75.8145263!3d14.5000946!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bba2eacf63fd363%3A0xdfe461d1965c37aa!2sThaibha%20Greenway%20School%20%7C%7C%20Indira%20Nagar%20%7C%7C%20Harihar!5e0!3m2!1sen!2sin!4v1710000000000!5m2!1sen!2sin"
+              width="100%" height="320" style="border:0;display:block;" allowfullscreen loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade" title="Thaibha Greenway School Location">
+            </iframe>
+          </div>
+          <!-- Working Hours Table -->
+          <div class="mt-6 bg-forest-50 rounded-2xl p-5 border border-forest-100">
+            <div class="font-semibold text-forest-800 mb-3 flex items-center gap-2">
+              <i data-lucide="calendar-clock" class="w-4 h-4"></i> School Calendar at a Glance
+            </div>
+            <table class="working-hours-table w-full rounded-xl overflow-hidden">
+              <tbody>
+                <tr>
+                  <td>Academic Session</td>
+                  <td>April – March</td>
+                </tr>
+                <tr>
+                  <td>Summer Vacation</td>
+                  <td>May 15 – June 10</td>
+                </tr>
+                <tr>
+                  <td>Diwali Break</td>
+                  <td>2 days (as per calendar)</td>
+                </tr>
+                <tr>
+                  <td>Exam Period (Board)</td>
+                  <td>February – March</td>
+                </tr>
+                <tr>
+                  <td>Annual Day</td>
+                  <td>January (typically)</td>
+                </tr>
+                <tr>
+                  <td>PTM Dates</td>
+                  <td>Quarterly – announced separately</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <!-- CONTACT FORM -->
+        <div data-aos="fade-left">
+          <div class="bg-white border border-gray-200 rounded-3xl p-8 shadow-sm">
+            <div class="mb-6">
+              <h3 class="font-serif text-2xl font-bold text-gray-900 mb-1">Send Us a Message</h3>
+              <p class="text-gray-500 text-sm">We typically respond within 1 business day.</p>
+            </div>
+
+            <form id="contactForm" novalidate>
+              <div class="grid sm:grid-cols-2 gap-4">
+                <div class="form-group">
+                  <label class="form-label" for="firstName">First Name <span class="text-red-500">*</span></label>
+                  <input type="text" id="firstName" name="firstName" class="form-input" placeholder="Ramesh" required />
+                </div>
+                <div class="form-group">
+                  <label class="form-label" for="lastName">Last Name <span class="text-red-500">*</span></label>
+                  <input type="text" id="lastName" name="lastName" class="form-input" placeholder="Kumar" required />
+                </div>
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="email">Email Address <span class="text-red-500">*</span></label>
+                <input type="email" id="email" name="email" class="form-input" placeholder="you@example.com" required />
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="phone">Phone Number <span class="text-red-500">*</span></label>
+                <input type="tel" id="phone" name="phone" class="form-input" placeholder="+91 9164340830" required />
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="subject">Subject</label>
+                <select id="subject" name="subject" class="form-input">
+                  <option value="">Select a topic...</option>
+                  <option>Admission Enquiry</option>
+                  <option>Fee Structure</option>
+                  <option>Transport & Bus Routes</option>
+                  <option>Academic Information</option>
+                  <option>Infrastructure Visit</option>
+                  <option>General Query</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="message">Your Message <span class="text-red-500">*</span></label>
+                <textarea id="message" name="message" class="form-input" rows="4"
+                  placeholder="Write your message here..." required></textarea>
+              </div>
+              <button type="submit" id="submitBtn"
+                class="w-full bg-forest-700 hover:bg-forest-800 text-white py-3.5 rounded-xl font-semibold text-sm transition-all flex items-center justify-center gap-2 shadow-md">
+                <span class="spinner" id="btnSpinner"></span>
+                <span class="btn-text flex items-center gap-2">
+                  <i data-lucide="send" class="w-4 h-4"></i> Send Message
+                </span>
+              </button>
+              <div id="successMsg">
+                <i data-lucide="check-circle-2" class="w-5 h-5"></i>
+                Thank you! Your message has been received. We'll be in touch shortly.
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ADMISSION ENQUIRY SECTION -->
+  <section id="enquiry" class="py-20 bg-forest-50">
+    <div class="container mx-auto px-6 lg:px-12">
+      <div class="text-center mb-12" data-aos="fade-up">
+        <div
+          class="inline-flex items-center gap-2 bg-white border border-forest-200 text-forest-700 text-sm font-semibold px-4 py-2 rounded-full mb-4">
+          <i data-lucide="user-plus" class="w-4 h-4"></i> Admissions 2025–26
+        </div>
+        <h2 class="font-serif text-4xl font-bold text-gray-900">Admission Enquiry</h2>
+        <p class="text-gray-500 mt-3 max-w-xl mx-auto">Interested in enrolling your child? Fill in the form below and
+          our admissions team will contact you within 24 hours.</p>
+      </div>
+
+      <div class="grid lg:grid-cols-3 gap-8 items-start">
+        <!-- Admission Process Card -->
+        <div class="lg:col-span-1" data-aos="fade-right">
+          <div class="admission-card mb-6">
+            <div class="relative z-10">
+              <div class="font-serif text-2xl font-bold mb-2">Admissions Open</div>
+              <div class="text-white/70 text-sm mb-6">Academic Year 2025–26</div>
+              <div class="space-y-3">
+                <div class="flex items-start gap-3">
+                  <div
+                    class="w-7 h-7 bg-white/20 rounded-lg flex items-center justify-center text-gold-400 font-bold text-xs shrink-0">
+                    1</div>
+                  <div class="text-sm text-white/80">Fill out the enquiry form online or visit school office</div>
+                </div>
+                <div class="flex items-start gap-3">
+                  <div
+                    class="w-7 h-7 bg-white/20 rounded-lg flex items-center justify-center text-gold-400 font-bold text-xs shrink-0">
+                    2</div>
+                  <div class="text-sm text-white/80">Receive application form and complete it with required documents
+                  </div>
+                </div>
+                <div class="flex items-start gap-3">
+                  <div
+                    class="w-7 h-7 bg-white/20 rounded-lg flex items-center justify-center text-gold-400 font-bold text-xs shrink-0">
+                    3</div>
+                  <div class="text-sm text-white/80">Interaction session with child and parents with the Principal</div>
+                </div>
+                <div class="flex items-start gap-3">
+                  <div
+                    class="w-7 h-7 bg-white/20 rounded-lg flex items-center justify-center text-gold-400 font-bold text-xs shrink-0">
+                    4</div>
+                  <div class="text-sm text-white/80">Admission confirmed upon fee payment and document verification
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Documents Checklist -->
+          <div class="bg-white rounded-2xl border border-gray-200 p-5">
+            <div class="font-semibold text-gray-900 mb-3 flex items-center gap-2">
+              <i data-lucide="clipboard-list" class="w-4 h-4 text-forest-700"></i> Documents Required
+            </div>
+            <ul class="space-y-2 text-sm text-gray-600">
+              <li class="flex items-center gap-2"><i data-lucide="check" class="w-3.5 h-3.5 text-forest-600"></i> Birth
+                Certificate (original + copy)</li>
+              <li class="flex items-center gap-2"><i data-lucide="check" class="w-3.5 h-3.5 text-forest-600"></i>
+                Aadhaar Card (child + parents)</li>
+              <li class="flex items-center gap-2"><i data-lucide="check" class="w-3.5 h-3.5 text-forest-600"></i>
+                Previous class report card / TC</li>
+              <li class="flex items-center gap-2"><i data-lucide="check" class="w-3.5 h-3.5 text-forest-600"></i> Caste
+                Certificate (if applicable)</li>
+              <li class="flex items-center gap-2"><i data-lucide="check" class="w-3.5 h-3.5 text-forest-600"></i>
+                Passport-size photographs (4 nos.)</li>
+              <li class="flex items-center gap-2"><i data-lucide="check" class="w-3.5 h-3.5 text-forest-600"></i>
+                Address proof (electricity bill / Aadhaar)</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Admission Form -->
+        <div class="lg:col-span-2" data-aos="fade-left">
+          <div class="bg-white border border-gray-200 rounded-3xl p-8 shadow-sm">
+            <h3 class="font-serif text-xl font-bold text-gray-900 mb-6">Student Admission Enquiry Form</h3>
+            <form id="admissionForm" novalidate>
+              <div class="grid sm:grid-cols-2 gap-4">
+                <div class="form-group">
+                  <label class="form-label" for="studentName">Student's Full Name <span
+                      class="text-red-500">*</span></label>
+                  <input type="text" id="studentName" class="form-input" placeholder="Full name of the student"
+                    required />
+                </div>
+                <div class="form-group">
+                  <label class="form-label" for="dob">Date of Birth <span class="text-red-500">*</span></label>
+                  <input type="date" id="dob" class="form-input" required />
+                </div>
+              </div>
+              <div class="grid sm:grid-cols-2 gap-4">
+                <div class="form-group">
+                  <label class="form-label" for="classApplying">Applying for Class <span
+                      class="text-red-500">*</span></label>
+                  <select id="classApplying" class="form-input" required>
+                    <option value="">Select Class</option>
+                    <option>LKG</option>
+                    <option>UKG</option>
+                    <option>Class I</option>
+                    <option>Class II</option>
+                    <option>Class III</option>
+                    <option>Class IV</option>
+                    <option>Class V</option>
+                    <option>Class VI</option>
+                    <option>Class VII</option>
+                    <option>Class VIII</option>
+                    <option>Class IX</option>
+                    <option>Class X</option>
+                    <option>Class XI (Science)</option>
+                    <option>Class XI (Commerce)</option>
+                  </select>
+                </div>
+                <div class="form-group">
+                  <label class="form-label" for="gender">Gender</label>
+                  <select id="gender" class="form-input">
+                    <option value="">Select</option>
+                    <option>Male</option>
+                    <option>Female</option>
+                    <option>Other</option>
+                  </select>
+                </div>
+              </div>
+              <div class="grid sm:grid-cols-2 gap-4">
+                <div class="form-group">
+                  <label class="form-label" for="parentName">Parent / Guardian Name <span
+                      class="text-red-500">*</span></label>
+                  <input type="text" id="parentName" class="form-input" placeholder="Father / Mother / Guardian"
+                    required />
+                </div>
+                <div class="form-group">
+                  <label class="form-label" for="parentPhone">Contact Number <span class="text-red-500">*</span></label>
+                  <input type="tel" id="parentPhone" class="form-input" placeholder="+91 XXXXX XXXXX" required />
+                </div>
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="parentEmail">Email Address</label>
+                <input type="email" id="parentEmail" class="form-input" placeholder="parent@example.com" />
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="currentSchool">Current School (if applicable)</label>
+                <input type="text" id="currentSchool" class="form-input"
+                  placeholder="Name of previous / current school" />
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="additionalInfo">Any Additional Information</label>
+                <textarea id="additionalInfo" class="form-input" rows="3"
+                  placeholder="Any special requirements, medical information, or queries..."></textarea>
+              </div>
+              <div class="flex items-start gap-3 mb-5">
+                <input type="checkbox" id="consent" class="mt-1 accent-forest-700 w-4 h-4" />
+                <label for="consent" class="text-sm text-gray-600">I agree to be contacted by the school's admissions
+                  team regarding this enquiry. My details will be kept confidential and used only for admission
+                  purposes.</label>
+              </div>
+              <button type="submit" id="admitBtn"
+                class="w-full bg-forest-700 hover:bg-forest-800 text-white py-3.5 rounded-xl font-semibold text-sm transition-all flex items-center justify-center gap-2 shadow-md">
+                <span class="spinner" id="admitSpinner"></span>
+                <span class="admit-text flex items-center gap-2">
+                  <i data-lucide="user-plus" class="w-4 h-4"></i> Submit Admission Enquiry
+                </span>
+              </button>
+              <div id="admitSuccess" style="display:none;"
+                class="mt-4 bg-forest-50 border border-forest-200 rounded-xl p-4 text-forest-700 font-semibold text-center flex items-center justify-center gap-2">
+                <i data-lucide="check-circle-2" class="w-5 h-5"></i>
+                Enquiry submitted successfully! Our admissions team will contact you within 24 hours.
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ SECTION -->
+  <section class="py-20 bg-white">
+    <div class="container mx-auto px-6 lg:px-12 max-w-3xl">
+      <div class="text-center mb-12" data-aos="fade-up">
+        <div
+          class="inline-flex items-center gap-2 bg-forest-50 border border-forest-200 text-forest-700 text-sm font-semibold px-4 py-2 rounded-full mb-4">
+          <i data-lucide="help-circle" class="w-4 h-4"></i> FAQ
+        </div>
+        <h2 class="font-serif text-4xl font-bold text-gray-900">Frequently Asked Questions</h2>
+        <p class="text-gray-500 mt-3">Quick answers to common questions about Thaibha Greenway School.</p>
+      </div>
+
+      <div data-aos="fade-up">
+        <div class="faq-item">
+          <button class="faq-btn" onclick="toggleFaq(this)">
+            What classes does Thaibha Greenway School offer?
+            <i data-lucide="plus" class="w-5 h-5 faq-icon"></i>
+          </button>
+          <div class="faq-body">We offer classes from LKG through Class XII under the CBSE curriculum. Senior Secondary
+            (Classes XI–XII) is available in Science (PCM / PCB) and Commerce streams.</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-btn" onclick="toggleFaq(this)">
+            What are the school timings?
+            <i data-lucide="plus" class="w-5 h-5 faq-icon"></i>
+          </button>
+          <div class="faq-body">School operates Monday to Saturday. Classes run from 8:00 AM to 4:00 PM on weekdays and
+            8:00 AM to 1:00 PM on Saturdays. The school office is open 9:00 AM – 5:00 PM, Monday to Saturday.</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-btn" onclick="toggleFaq(this)">
+            Does the school provide transportation?
+            <i data-lucide="plus" class="w-5 h-5 faq-icon"></i>
+          </button>
+          <div class="faq-body">Yes, we operate 8 GPS-enabled school buses covering 15+ routes across Harihara and
+            surrounding areas. All buses are equipped with CCTV cameras and a dedicated female attendant for student
+            safety.</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-btn" onclick="toggleFaq(this)">
+            How can I schedule a campus visit?
+            <i data-lucide="plus" class="w-5 h-5 faq-icon"></i>
+          </button>
+          <div class="faq-body">You are welcome to visit our campus any school day between 9:00 AM and 12:00 PM. Please
+            call us in advance at +91 9164340830 or send an email to thaibacbsehrr@gmail.com to schedule your visit.
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-btn" onclick="toggleFaq(this)">
+            Is the school CBSE affiliated?
+            <i data-lucide="plus" class="w-5 h-5 faq-icon"></i>
+          </button>
+          <div class="faq-body">Yes, Thaibha Greenway School is affiliated with the Central Board of Secondary Education
+            (CBSE), New Delhi. Our affiliation number and all statutory disclosures are available on our <a
+              href="mandatory-disclosure.html" class="text-forest-700 font-semibold hover:underline">Mandatory
+              Disclosure</a> page.</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-btn" onclick="toggleFaq(this)">
+            What is the fee structure for 2025–26?
+            <i data-lucide="plus" class="w-5 h-5 faq-icon"></i>
+          </button>
+          <div class="faq-body">The complete fee structure for 2025–26 is available on our <a
+              href="mandatory-disclosure.html#fee-structure"
+              class="text-forest-700 font-semibold hover:underline">Mandatory Disclosure</a> page. You may also contact
+            the school office directly for detailed breakdowns. Fees vary by class group and are payable termly.</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-btn" onclick="toggleFaq(this)">
+            Are there any scholarships available?
+            <i data-lucide="plus" class="w-5 h-5 faq-icon"></i>
+          </button>
+          <div class="faq-body">We offer merit-based fee concessions for students who have scored 90%+ in the previous
+            year's annual examination. Additionally, concessions are available for wards of teaching staff and for
+            siblings enrolled in the school. Please enquire at the school office for details.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- QUICK LINKS STRIP -->
+  <section class="py-12 bg-forest-800">
+    <div class="container mx-auto px-6 lg:px-12">
+      <div class="flex flex-wrap items-center justify-between gap-6">
+        <div class="text-white">
+          <div class="font-serif text-2xl font-bold">Ready to Join Our School Family?</div>
+          <div class="text-forest-300 text-sm mt-1">Thaibha Greenway School – CBSE Affiliated | Harihara, Karnataka
+          </div>
+        </div>
+        <div class="flex flex-wrap gap-3">
+          <a href="#enquiry"
+            class="bg-gold-500 hover:bg-gold-400 text-forest-900 font-semibold px-6 py-3 rounded-xl text-sm transition-all flex items-center gap-2 shadow">
+            <i data-lucide="user-plus" class="w-4 h-4"></i> Apply for Admission
+          </a>
+          <a href="mandatory-disclosure.html"
+            class="bg-white/10 hover:bg-white/20 text-white font-semibold px-6 py-3 rounded-xl text-sm transition-all flex items-center gap-2 border border-white/20">
+            <i data-lucide="file-text" class="w-4 h-4"></i> Mandatory Disclosure
+          </a>
+          <a href="tel:+919164340830"
+            class="bg-white/10 hover:bg-white/20 text-white font-semibold px-6 py-3 rounded-xl text-sm transition-all flex items-center gap-2 border border-white/20">
+            <i data-lucide="phone" class="w-4 h-4"></i> Call Now
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="bg-forest-950 text-white">
+    <div
+      class="container mx-auto px-6 lg:px-12 py-10 flex flex-col md:flex-row items-center justify-between gap-4 text-forest-400 text-sm">
+      <p>© 2025 Thaibha Greenway School, Harihara. All Rights Reserved.</p>
+      <div class="flex gap-6">
+        <a href="index.html" class="hover:text-white transition">Home</a>
+        <a href="mandatory-disclosure.html" class="hover:text-white transition">Mandatory Disclosure</a>
+        <a href="contact.html" class="hover:text-white transition">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <button id="backToTop"
+    class="fixed bottom-6 right-6 z-50 w-12 h-12 bg-forest-700 hover:bg-forest-800 text-white rounded-2xl shadow-lg flex items-center justify-center transition-all duration-300 opacity-0 translate-y-4">
+    <i data-lucide="chevron-up" class="w-5 h-5"></i>
+  </button>
+
+  <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+  <script src="script.js"></script>
+  <script>
+    // Contact Form
+    document.getElementById('contactForm').addEventListener('submit', function (e) {
+      e.preventDefault();
+      const btn = document.getElementById('submitBtn');
+      const spinner = document.getElementById('btnSpinner');
+      const btnText = btn.querySelector('.btn-text');
+      spinner.style.display = 'inline-block';
+      btnText.style.display = 'none';
+      btn.disabled = true;
+      setTimeout(() => {
+        spinner.style.display = 'none';
+        btnText.style.display = 'inline-flex';
+        btn.disabled = false;
+        document.getElementById('successMsg').classList.add('show');
+        lucide.createIcons();
+        this.reset();
+        setTimeout(() => document.getElementById('successMsg').classList.remove('show'), 5000);
+      }, 1500);
+    });
+
+    // Admission Form
+    document.getElementById('admissionForm').addEventListener('submit', function (e) {
+      e.preventDefault();
+      const btn = document.getElementById('admitBtn');
+      const spinner = document.getElementById('admitSpinner');
+      const btnText = btn.querySelector('.admit-text');
+      spinner.style.display = 'inline-block';
+      btnText.style.display = 'none';
+      btn.disabled = true;
+      setTimeout(() => {
+        spinner.style.display = 'none';
+        btnText.style.display = 'inline-flex';
+        btn.disabled = false;
+        document.getElementById('admitSuccess').style.display = 'flex';
+        lucide.createIcons();
+        this.reset();
+        setTimeout(() => document.getElementById('admitSuccess').style.display = 'none', 6000);
+      }, 1800);
+    });
+
+    // FAQ Toggle
+    function toggleFaq(btn) {
+      const body = btn.nextElementSibling;
+      const isOpen = body.classList.contains('open');
+      // Close all
+      document.querySelectorAll('.faq-body').forEach(b => b.classList.remove('open'));
+      document.querySelectorAll('.faq-btn').forEach(b => b.classList.remove('active'));
+      if (!isOpen) {
+        body.classList.add('open');
+        btn.classList.add('active');
+      }
+    }
+  </script>
+</body>
+
+</html>

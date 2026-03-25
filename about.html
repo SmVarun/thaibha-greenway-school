@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About Us – Thaiba Greenways School</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700;900&family=DM+Sans:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css" />
+  <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js"></script>
+  <link rel="stylesheet" href="style.css" />
+  <script>tailwind.config = { theme: { extend: { colors: { forest: { 50: '#f0faf0', 100: '#dcf5dc', 200: '#bbeabb', 300: '#88d888', 400: '#55c655', 500: '#2eaa2e', 600: '#1e8a1e', 700: '#166b16', 800: '#0f4f0f', 900: '#0a360a' }, gold: { 400: '#f5c842', 500: '#e8b820', 600: '#c9950a' } }, fontFamily: { serif: ['Playfair Display', 'Georgia', 'serif'], sans: ['DM Sans', 'sans-serif'] } } } }</script>
+</head>
+
+<body class="font-sans bg-white text-gray-800">
+
+  <!-- NAVBAR (same structure) -->
+  <header id="navbar" class="fixed top-0 left-0 right-0 z-50 transition-all duration-500">
+    <div class="nav-top bg-forest-800 text-white text-xs py-1.5 px-6 flex items-center justify-between">
+      <div class="flex items-center gap-4"><span class="flex items-center gap-1"><i data-lucide="phone"
+            class="w-3 h-3"></i> +91 9164340830</span><span class="flex items-center gap-1"><i data-lucide="mail"
+            class="w-3 h-3"></i> thaibacbsehrr@gmail.com</span></div>
+      <div class="flex items-center gap-4"><span
+          class="bg-gold-500 text-forest-900 font-semibold px-3 py-0.5 rounded-full text-xs animate-pulse">Admissions
+          Open 2025–26</span><a href="mandatory-disclosure.html" class="hover:text-gold-400 transition">Mandatory
+          Disclosure</a></div>
+    </div>
+    <nav class="nav-main bg-white/95 backdrop-blur-md shadow-sm px-6 lg:px-12 py-3 flex items-center justify-between">
+      <a href="index.html" class="flex items-center gap-3">
+        <div
+          class="logo-icon w-12 h-12 bg-forest-700 rounded-xl flex items-center justify-center text-white font-serif font-bold text-xl shadow-lg">
+          TG</div>
+        <div>
+          <div class="font-serif font-bold text-forest-800 text-lg leading-tight">Thaiba Greenways School</div>
+          <div class="text-xs text-gray-500">CBSE Affiliated | Harihara, Karnataka</div>
+        </div>
+      </a>
+      <ul class="hidden lg:flex items-center gap-1 text-sm font-medium text-gray-700">
+        <li><a href="index.html"
+            class="nav-link px-3 py-2 rounded-lg hover:bg-forest-50 hover:text-forest-700 transition-all">Home</a></li>
+        <li><a href="about.html"
+            class="nav-link px-3 py-2 rounded-lg hover:bg-forest-50 hover:text-forest-700 transition-all">About Us</a>
+        </li>
+        <li><a href="academics.html"
+            class="nav-link px-3 py-2 rounded-lg hover:bg-forest-50 hover:text-forest-700 transition-all">Academics</a>
+        </li>
+        <li><a href="infrastructure.html"
+            class="nav-link px-3 py-2 rounded-lg hover:bg-forest-50 hover:text-forest-700 transition-all">Infrastructure</a>
+        </li>
+        <li><a href="faculty.html"
+            class="nav-link px-3 py-2 rounded-lg hover:bg-forest-50 hover:text-forest-700 transition-all">Faculty</a>
+        </li>
+        <li><a href="gallery.html"
+            class="nav-link px-3 py-2 rounded-lg hover:bg-forest-50 hover:text-forest-700 transition-all">Gallery</a>
+        </li>
+        <li><a href="mandatory-disclosure.html"
+            class="nav-link px-3 py-2 rounded-lg hover:bg-forest-50 hover:text-forest-700 transition-all">Disclosure</a>
+        </li>
+        <li><a href="contact.html"
+            class="nav-link px-3 py-2 rounded-lg hover:bg-forest-50 hover:text-forest-700 transition-all">Contact</a>
+        </li>
+      </ul>
+      <a href="contact.html"
+        class="hidden lg:inline-flex items-center gap-2 bg-forest-700 hover:bg-forest-800 text-white px-5 py-2.5 rounded-xl text-sm font-semibold transition-all shadow"><i
+          data-lucide="user-plus" class="w-4 h-4"></i> Enquire Now</a>
+      <button id="menuToggle" class="lg:hidden p-2 rounded-lg hover:bg-gray-100"><i data-lucide="menu"
+          class="w-6 h-6"></i></button>
+    </nav>
+    <div id="mobileMenu" class="hidden lg:hidden bg-white border-t shadow-xl">
+      <div class="px-6 py-4 flex flex-col gap-1 text-sm font-medium"><a href="index.html"
+          class="py-2 px-3 rounded-lg hover:bg-forest-50 text-forest-800">Home</a><a href="about.html"
+          class="py-2 px-3 rounded-lg bg-forest-50 text-forest-700 font-semibold">About Us</a><a href="academics.html"
+          class="py-2 px-3 rounded-lg hover:bg-forest-50 text-gray-700">Academics</a><a href="infrastructure.html"
+          class="py-2 px-3 rounded-lg hover:bg-forest-50 text-gray-700">Infrastructure</a><a href="faculty.html"
+          class="py-2 px-3 rounded-lg hover:bg-forest-50 text-gray-700">Faculty</a><a href="gallery.html"
+          class="py-2 px-3 rounded-lg hover:bg-forest-50 text-gray-700">Gallery</a><a href="mandatory-disclosure.html"
+          class="py-2 px-3 rounded-lg hover:bg-forest-50 text-gray-700">Mandatory Disclosure</a><a href="contact.html"
+          class="py-2 px-3 rounded-lg hover:bg-forest-50 text-gray-700">Contact</a><a href="contact.html"
+          class="mt-2 bg-forest-700 text-white py-2.5 px-4 rounded-xl text-center font-semibold">Enquire Now</a></div>
+    </div>
+  </header>
+
+  <!-- PAGE HERO -->
+  <section class="page-hero">
+    <div class="container mx-auto px-6 lg:px-12">
+      <p class="breadcrumb mb-3"><a href="index.html">Home</a> / About Us</p>
+      <h1>About Thaiba Greenways School</h1>
+      <p class="text-white/70 mt-3 max-w-xl">A legacy of academic excellence, values, and holistic growth in the heart
+        of Harihara, Karnataka.</p>
+    </div>
+  </section>
+
+  <!-- VISION & MISSION -->
+  <section class="py-24 bg-white">
+    <div class="container mx-auto px-6 lg:px-12">
+      <div class="grid md:grid-cols-2 gap-8 mb-20">
+        <div class="bg-forest-50 border border-forest-200 rounded-3xl p-10" data-aos="fade-right">
+          <div class="w-14 h-14 bg-forest-700 rounded-2xl flex items-center justify-center mb-6"><i data-lucide="eye"
+              class="w-7 h-7 text-white"></i></div>
+          <h2 class="font-serif text-3xl font-bold text-forest-900 mb-4">Our Vision</h2>
+          <p class="text-gray-600 leading-relaxed">To be a centre of excellence that nurtures every child's potential —
+            academic, creative, moral and physical — creating future leaders who contribute meaningfully to society and
+            the nation.</p>
+          <div class="mt-6 border-l-4 border-forest-500 pl-5 italic text-forest-800">"Education is not the filling of a
+            pail, but the lighting of a fire."<br /><span class="text-xs text-gray-500 not-italic mt-1 block">— W.B.
+              Yeats</span></div>
+        </div>
+        <div class="bg-gold-400/10 border border-gold-400/30 rounded-3xl p-10" data-aos="fade-left">
+          <div class="w-14 h-14 bg-gold-500 rounded-2xl flex items-center justify-center mb-6"><i data-lucide="target"
+              class="w-7 h-7 text-forest-900"></i></div>
+          <h2 class="font-serif text-3xl font-bold text-gray-900 mb-4">Our Mission</h2>
+          <ul class="space-y-3 text-gray-600">
+            <li class="flex items-start gap-3"><i data-lucide="check-circle-2"
+                class="w-5 h-5 text-forest-600 mt-0.5 shrink-0"></i>Deliver quality CBSE education accessible to all
+              students of Harihara</li>
+            <li class="flex items-start gap-3"><i data-lucide="check-circle-2"
+                class="w-5 h-5 text-forest-600 mt-0.5 shrink-0"></i>Foster critical thinking, creativity, and digital
+              literacy in every learner</li>
+            <li class="flex items-start gap-3"><i data-lucide="check-circle-2"
+                class="w-5 h-5 text-forest-600 mt-0.5 shrink-0"></i>Build character grounded in Indian values,
+              integrity, and empathy</li>
+            <li class="flex items-start gap-3"><i data-lucide="check-circle-2"
+                class="w-5 h-5 text-forest-600 mt-0.5 shrink-0"></i>Partner with parents in the holistic development of
+              each student</li>
+            <li class="flex items-start gap-3"><i data-lucide="check-circle-2"
+                class="w-5 h-5 text-forest-600 mt-0.5 shrink-0"></i>Provide a safe, inclusive, and inspiring campus
+              environment</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- CHAIRMAN MESSAGE -->
+      <div class="grid lg:grid-cols-5 gap-10 items-start mb-20" data-aos="fade-up">
+        <div class="lg:col-span-2">
+          <div class="rounded-3xl overflow-hidden shadow-xl aspect-square">
+            <img src="images/Main_School_Biulding.png" alt="Thaiba Greenways School"
+              class="w-full h-full object-cover" />
+          </div>
+        </div>
+        <div class="lg:col-span-3">
+          <div
+            class="inline-flex items-center gap-2 bg-forest-50 border border-forest-200 text-forest-700 text-sm font-semibold px-4 py-2 rounded-full mb-5">
+            <i data-lucide="message-square" class="w-4 h-4"></i> Chairman's Message
+          </div>
+          <h2 class="font-serif text-4xl font-bold text-gray-900 mb-6 leading-tight">A Word from the Chairman</h2>
+          <div class="space-y-4 text-gray-600 leading-relaxed">
+            <p>Dear Parents, Students and Well-Wishers,</p>
+            <p>When we founded Thaiba Greenways School, our dream was simple yet profound: to create an institution in
+              Harihara where every child, regardless of background, could access world-class CBSE education and grow
+              into a confident, capable, and compassionate human being.</p>
+            <p>Today, I am proud to see that dream take shape through the dedication of our teachers, the trust of our
+              parents, and most importantly, the enthusiasm of our students. We have built not just a school, but a
+              community — a family committed to excellence.</p>
+            <p>As we continue to grow, we remain anchored in our values: integrity, curiosity, kindness, and the
+              relentless pursuit of knowledge. I invite every family to be part of this extraordinary journey.</p>
+            <p class="font-semibold text-forest-800">With warm regards,<br />Sir Mohammed Rafiq K K<br /><span
+                class="font-normal text-gray-600 text-sm">Chairman, Thaiba Greenways School</span></p>
+          </div>
+        </div>
+      </div>
+
+      <!-- PRINCIPAL MESSAGE -->
+      <div class="grid lg:grid-cols-5 gap-10 items-start mb-20" data-aos="fade-up">
+        <div class="lg:col-span-3 order-2 lg:order-1">
+          <div
+            class="inline-flex items-center gap-2 bg-forest-50 border border-forest-200 text-forest-700 text-sm font-semibold px-4 py-2 rounded-full mb-5">
+            <i data-lucide="message-square" class="w-4 h-4"></i> Principal's Message
+          </div>
+          <h2 class="font-serif text-4xl font-bold text-gray-900 mb-6 leading-tight">A Word from the Principal</h2>
+          <div class="space-y-4 text-gray-600 leading-relaxed">
+            <p>Dear Students, Parents and the Thaiba Greenways Family,</p>
+            <p>Every child is a unique individual with immense potential waiting to be discovered. At Thaiba Greenways
+              School, our teachers don't just teach — they inspire, mentor, and walk alongside each student on their
+              learning journey.</p>
+            <p>We believe in an education that is experiential, joyful, and deeply rooted in the CBSE framework's best
+              practices. Our smart classrooms, well-stocked library, and modern laboratories ensure that learning is
+              never just theory — it is always connected to the real world.</p>
+            <p>To every student: your best is yet to come. To every parent: thank you for trusting us with your most
+              precious treasure. Together, we will make this journey remarkable.</p>
+            <p class="font-semibold text-forest-800">Warmly,<br />Ms. Raqeeba Shaistha K K, M.Sc., B.Ed.<br /><span
+                class="font-normal text-gray-600 text-sm">Principal, Thaiba Greenways School</span></p>
+          </div>
+        </div>
+        <div class="lg:col-span-2 order-1 lg:order-2">
+          <div class="rounded-3xl overflow-hidden shadow-xl aspect-square">
+            <img src="images/Smart_Classroom.png" alt="Thaiba Greenways School Campus"
+              class="w-full h-full object-cover" />
+          </div>
+        </div>
+      </div>
+
+      <!-- SCHOOL OVERVIEW -->
+      <div data-aos="fade-up">
+        <div class="text-center mb-10">
+          <div
+            class="inline-flex items-center gap-2 bg-forest-50 border border-forest-200 text-forest-700 text-sm font-semibold px-4 py-2 rounded-full mb-4">
+            <i data-lucide="info" class="w-4 h-4"></i> School Overview
+          </div>
+          <h2 class="font-serif text-4xl font-bold text-gray-900">At a Glance</h2>
+        </div>
+        <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-5">
+          <div class="bg-forest-50 rounded-2xl p-6 text-center border border-forest-100">
+            <div class="font-serif text-3xl font-bold text-forest-700 mb-2">CBSE</div>
+            <div class="text-sm text-gray-600">National Board Affiliation</div>
+          </div>
+          <div class="bg-forest-50 rounded-2xl p-6 text-center border border-forest-100">
+            <div class="font-serif text-3xl font-bold text-forest-700 mb-2">Pre Nursery–XI</div>
+            <div class="text-sm text-gray-600">Classes Offered</div>
+          </div>
+          <div class="bg-forest-50 rounded-2xl p-6 text-center border border-forest-100">
+            <div class="font-serif text-3xl font-bold text-forest-700 mb-2">English</div>
+            <div class="text-sm text-gray-600">Medium of Instruction</div>
+          </div>
+          <div class="bg-forest-50 rounded-2xl p-6 text-center border border-forest-100">
+            <div class="font-serif text-3xl font-bold text-forest-700 mb-2">5 Acres</div>
+            <div class="text-sm text-gray-600">Campus Area</div>
+          </div>
+          <div class="bg-forest-50 rounded-2xl p-6 text-center border border-forest-100">
+            <div class="font-serif text-3xl font-bold text-forest-700 mb-2">Co-Ed</div>
+            <div class="text-sm text-gray-600">School Type</div>
+          </div>
+          <div class="bg-forest-50 rounded-2xl p-6 text-center border border-forest-100">
+            <div class="font-serif text-3xl font-bold text-forest-700 mb-2">Day</div>
+            <div class="text-sm text-gray-600">School Timing</div>
+          </div>
+          <div class="bg-forest-50 rounded-2xl p-6 text-center border border-forest-100">
+            <div class="font-serif text-3xl font-bold text-forest-700 mb-2">1200+</div>
+            <div class="text-sm text-gray-600">Students</div>
+          </div>
+          <div class="bg-forest-50 rounded-2xl p-6 text-center border border-forest-100">
+            <div class="font-serif text-3xl font-bold text-forest-700 mb-2">65+</div>
+            <div class="text-sm text-gray-600">Staff Members</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="bg-forest-950 text-white">
+    <div
+      class="container mx-auto px-6 lg:px-12 py-10 flex flex-col md:flex-row items-center justify-between gap-4 text-forest-400 text-sm">
+      <p>© 2025 Thaiba Greenways School, Harihara. All Rights Reserved.</p>
+      <div class="flex gap-6"><a href="index.html" class="hover:text-white transition">Home</a><a
+          href="mandatory-disclosure.html" class="hover:text-white transition">Mandatory Disclosure</a><a
+          href="contact.html" class="hover:text-white transition">Contact</a></div>
+    </div>
+  </footer>
+
+  <button id="backToTop"
+    class="fixed bottom-6 right-6 z-50 w-12 h-12 bg-forest-700 hover:bg-forest-800 text-white rounded-2xl shadow-lg flex items-center justify-center transition-all duration-300 opacity-0 translate-y-4"><i
+      data-lucide="chevron-up" class="w-5 h-5"></i></button>
+  <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+  <script src="script.js"></script>
+</body>
+
+</html>
